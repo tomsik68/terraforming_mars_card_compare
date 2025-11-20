@@ -1,0 +1,14 @@
+[project]
+name = "card-compare"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "marimo[recommended]>=0.17.8",
+    "upsetplot>=0.9.0",
+]
+
+# --- ADD THIS SECTION BELOW ---
+[tool.marimo.runtime]
+output_max_bytes = 25_000_000

@@ -1,0 +1,84 @@
+{
+  "version": "1",
+  "metadata": {
+    "marimo_version": "0.17.8"
+  },
+  "cells": [
+    {
+      "id": "Hbol",
+      "code_hash": "e5aced84abb02209a4d83943dfec05dd",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><h1 id=\"card-comparison\">Card comparison</h1></span>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "MJUe",
+      "code_hash": "380dfc548c898701397f410c138d5eaa",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/plain": ""
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "vblA",
+      "code_hash": "c6e16d23b123b3326e887a5e072b40ce",
+      "outputs": [
+        {
+          "type": "error",
+          "ename": "exception",
+          "evalue": "Message: Service /home/adamk/.cache/selenium/msedgedriver/linux64/142.0.3595.80/msedgedriver unexpectedly exited. Status code was: 127\n",
+          "traceback": []
+        }
+      ],
+      "console": [
+        {
+          "type": "stream",
+          "name": "stderr",
+          "text": "<span class=\"codehilite\"><div class=\"highlight\"><pre><span></span><span class=\"gt\">Traceback (most recent call last):</span>\n  File <span class=\"nb\">&quot;/tmp/marimo_22519/__marimo__cell_vblA_.py&quot;</span>, line <span class=\"m\">6</span>, in <span class=\"n\">&lt;module&gt;</span>\n<span class=\"w\">    </span><span class=\"n\">driver</span> <span class=\"o\">=</span> <span class=\"n\">webdriver</span><span class=\"o\">.</span><span class=\"n\">Edge</span><span class=\"p\">(</span><span class=\"n\">options</span><span class=\"o\">=</span><span class=\"n\">edge_options</span><span class=\"p\">)</span>\n<span class=\"w\">             </span><span class=\"pm\">^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^</span>\n  File <span class=\"nb\">&quot;/home/adamk/card_compare/.venv/lib/python3.12/site-packages/selenium/webdriver/edge/webdriver.py&quot;</span>, line <span class=\"m\">49</span>, in <span class=\"n\">__init__</span>\n<span class=\"w\">    </span><span class=\"nb\">super</span><span class=\"p\">()</span><span class=\"o\">.</span><span class=\"fm\">__init__</span><span class=\"p\">(</span>\n  File <span class=\"nb\">&quot;/home/adamk/card_compare/.venv/lib/python3.12/site-packages/selenium/webdriver/chromium/webdriver.py&quot;</span>, line <span class=\"m\">60</span>, in <span class=\"n\">__init__</span>\n<span class=\"w\">    </span><span class=\"bp\">self</span><span class=\"o\">.</span><span class=\"n\">service</span><span class=\"o\">.</span><span class=\"n\">start</span><span class=\"p\">()</span>\n  File <span class=\"nb\">&quot;/home/adamk/card_compare/.venv/lib/python3.12/site-packages/selenium/webdriver/common/service.py&quot;</span>, line <span class=\"m\">110</span>, in <span class=\"n\">start</span>\n<span class=\"w\">    </span><span class=\"bp\">self</span><span class=\"o\">.</span><span class=\"n\">assert_process_still_running</span><span class=\"p\">()</span>\n  File <span class=\"nb\">&quot;/home/adamk/card_compare/.venv/lib/python3.12/site-packages/selenium/webdriver/common/service.py&quot;</span>, line <span class=\"m\">123</span>, in <span class=\"n\">assert_process_still_running</span>\n<span class=\"w\">    </span><span class=\"k\">raise</span> <span class=\"n\">WebDriverException</span><span class=\"p\">(</span><span class=\"sa\">f</span><span class=\"s2\">&quot;Service </span><span class=\"si\">{</span><span class=\"bp\">self</span><span class=\"o\">.</span><span class=\"n\">_path</span><span class=\"si\">}</span><span class=\"s2\"> unexpectedly exited. Status code was: </span><span class=\"si\">{</span><span class=\"n\">return_code</span><span class=\"si\">}</span><span class=\"s2\">&quot;</span><span class=\"p\">)</span>\n<span class=\"gr\">selenium.common.exceptions.WebDriverException</span>: <span class=\"n\">Message: Service /home/adamk/.cache/selenium/msedgedriver/linux64/142.0.3595.80/msedgedriver unexpectedly exited. Status code was: 127</span>\n</pre></div>\n</span>",
+          "mimetype": "application/vnd.marimo+traceback"
+        }
+      ]
+    },
+    {
+      "id": "bkHC",
+      "code_hash": "20d2fc5bffde6575236009851515c0a6",
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "lEQa",
+      "code_hash": "8a680fb006a3431083667f51cae7edf8",
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "PKri",
+      "code_hash": "a53de991d1e3cfb5b8dcdc1b093236dc",
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "Xref",
+      "code_hash": "44e14f28ec220718ccbe2ffb81eba11a",
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "SFPL",
+      "code_hash": "1d0db38904205bec4d6f6f6a1f6cec3e",
+      "outputs": [],
+      "console": []
+    }
+  ]
+}
