@@ -20,12 +20,19 @@ def _():
 
 @app.cell
 async def _(sys, warnings):
-    # 1. Install if in WASM/Browser
+    import asyncio
+
+    # The 'pyodide' check is good! It ensures this block only runs in the browser.
     if "pyodide" in sys.modules:
         import micropip
-        # deps=False fixes the error by stopping it from trying to install 
-        # Pandas/Matplotlib again (which are already in the browser)
-        await micropip.install("upsetplot", deps=False)
+
+        try:
+            # Run the installation asynchronously
+            await micropip.install("https://adamkubovic.github.io/card_compare/upsetplot-0.10.dev1-py3-none-any.whl")
+            print("'upsetplot' installed successfully.")
+        except Exception as e:
+            print(f"Failed to install 'upsetplot'. Error: {e}")
+            print("Check the browser console for a detailed traceback.")
 
     # 2. Import
     from upsetplot import UpSet, from_memberships, plot
@@ -183,6 +190,11 @@ def _():
     # upset.plot()
 
     # mo.mpl.interactive(plt.gcf())
+    return
+
+
+@app.cell
+def _():
     return
 
 
