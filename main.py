@@ -6,21 +6,25 @@ app = marimo.App(width="full")
 
 @app.cell(hide_code=True)
 def _():
-    import json
     import sys
+    import json
+    import requests
     import warnings
+    from io import StringIO
 
     import marimo as mo
     import polars as pl
     import numpy as np
 
     import matplotlib.pyplot as plt
-    return mo, pl, plt, sys, warnings
+    return StringIO, mo, pl, plt, requests, sys, warnings
 
 
 @app.cell
 async def _(sys, warnings):
     import asyncio
+
+    github_url = "https://adamkubovic.github.io/card_compare"
 
     # The 'pyodide' check is good! It ensures this block only runs in the browser.
     if "pyodide" in sys.modules:
@@ -28,7 +32,7 @@ async def _(sys, warnings):
 
         try:
             # Run the installation asynchronously
-            await micropip.install("https://adamkubovic.github.io/card_compare/upsetplot-0.10.dev1-py3-none-any.whl")
+            await micropip.install(f"{github_url}/upsetplot-0.10.dev1-py3-none-any.whl")
             print("'upsetplot' installed successfully.")
         except Exception as e:
             print(f"Failed to install 'upsetplot'. Error: {e}")
@@ -43,7 +47,7 @@ async def _(sys, warnings):
         category=FutureWarning, 
         module="upsetplot"
     )
-    return from_memberships, plot
+    return from_memberships, github_url, plot
 
 
 @app.cell(hide_code=True)
@@ -54,11 +58,18 @@ def _(mo):
     return
 
 
-@app.cell(hide_code=True)
-def _(mo, pl):
+@app.cell
+def _(github_url, requests):
+    requests.get(f"{github_url}/cards_data.json")
+    return
+
+
+@app.cell
+def _(StringIO, github_url, pl, requests):
     # 1. Create DataFrame
     # Polars handles lists of dicts natively
-    df = pl.read_json(str(mo.notebook_location() / "cards_data.json"))
+
+    df = pl.read_json(StringIO(requests.get(f"{github_url}/cards_data.json")))
 
     # 2. Re-formatting columns
     df = (

@@ -1,0 +1,9462 @@
+[
+  {
+    "card_cost": "31",
+    "card_title": "16 Psyche",
+    "card_tags": [
+      "space"
+    ],
+    "expansion": "promo-icon",
+    "card_vp": "2"
+  },
+  {
+    "card_cost": "10",
+    "card_title": "Acidizing",
+    "card_tags": [
+      "venus",
+      "building"
+    ],
+    "expansion": "underworld-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "10",
+    "card_title": "Acquired Company",
+    "card_tags": [
+      "earth"
+    ],
+    "expansion": "corpera-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "12",
+    "card_title": "Adaptation Technology",
+    "card_tags": [
+      "science"
+    ],
+    "expansion": null,
+    "card_vp": "1"
+  },
+  {
+    "card_cost": "9",
+    "card_title": "Adapted Lichen",
+    "card_tags": [
+      "plant"
+    ],
+    "expansion": null,
+    "card_vp": null
+  },
+  {
+    "card_cost": "9",
+    "card_title": "Advanced Alloys",
+    "card_tags": [
+      "science"
+    ],
+    "expansion": "corpera-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "11",
+    "card_title": "Advanced Ecosystems",
+    "card_tags": [
+      "plant",
+      "microbe",
+      "animal"
+    ],
+    "expansion": null,
+    "card_vp": "3"
+  },
+  {
+    "card_cost": "18",
+    "card_title": "Advanced Power Grid",
+    "card_tags": [
+      "power",
+      "building",
+      "mars"
+    ],
+    "expansion": "pathfinders-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "4",
+    "card_title": "Advertising",
+    "card_tags": [
+      "earth"
+    ],
+    "expansion": "promo-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "2",
+    "card_title": "Aerial Lenses",
+    "card_tags": [],
+    "expansion": "turmoil-icon",
+    "card_vp": "-1"
+  },
+  {
+    "card_cost": "11",
+    "card_title": "Aerial Mappers",
+    "card_tags": [
+      "venus"
+    ],
+    "expansion": "venus-icon",
+    "card_vp": "1"
+  },
+  {
+    "card_cost": "26",
+    "card_title": "Aerobraked Ammonia Asteroid",
+    "card_tags": [
+      "space",
+      "event"
+    ],
+    "expansion": null,
+    "card_vp": null
+  },
+  {
+    "card_cost": "7",
+    "card_title": "Aerosport Tournament",
+    "card_tags": [
+      "event"
+    ],
+    "expansion": "venus-icon",
+    "card_vp": "1"
+  },
+  {
+    "card_cost": "14",
+    "card_title": "Agro-Drones",
+    "card_tags": [
+      "plant",
+      "mars"
+    ],
+    "expansion": "pathfinders-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "21",
+    "card_title": "AI Central",
+    "card_tags": [
+      "science",
+      "building"
+    ],
+    "expansion": "corpera-icon",
+    "card_vp": "1"
+  },
+  {
+    "card_cost": "6",
+    "card_title": "AI Controlled Mine Network",
+    "card_tags": [
+      "science"
+    ],
+    "expansion": "moon-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "0",
+    "card_title": "Air Raid",
+    "card_tags": [
+      "event"
+    ],
+    "expansion": "colonies-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "13",
+    "card_title": "Air-Scrapping Expedition",
+    "card_tags": [
+      "venus",
+      "event"
+    ],
+    "expansion": "venus-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "11",
+    "card_title": "Airliners",
+    "card_tags": [],
+    "expansion": "colonies-icon",
+    "card_vp": "1"
+  },
+  {
+    "card_cost": "10",
+    "card_title": "Algae",
+    "card_tags": [
+      "plant"
+    ],
+    "expansion": null,
+    "card_vp": null
+  },
+  {
+    "card_cost": "9",
+    "card_title": "Algae Bioreactors",
+    "card_tags": [
+      "plant"
+    ],
+    "expansion": "moon-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "5",
+    "card_title": "An Offer You Can't Refuse",
+    "card_tags": [
+      "event"
+    ],
+    "expansion": "moon-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "6",
+    "card_title": "Ancient Shipyards",
+    "card_tags": [
+      "moon",
+      "space"
+    ],
+    "expansion": "moon-icon",
+    "card_vp": "-1/"
+  },
+  {
+    "card_cost": "9",
+    "card_title": "Anthozoa",
+    "card_tags": [
+      "plant",
+      "animal",
+      "mars"
+    ],
+    "expansion": "pathfinders-icon",
+    "card_vp": "1/2"
+  },
+  {
+    "card_cost": "14",
+    "card_title": "Anti-Gravity Technology",
+    "card_tags": [
+      "science"
+    ],
+    "expansion": "corpera-icon",
+    "card_vp": "3"
+  },
+  {
+    "card_cost": "18",
+    "card_title": "Anti-trust Crackdown",
+    "card_tags": [
+      "earth",
+      "event"
+    ],
+    "expansion": "underworld-icon",
+    "card_vp": "2"
+  },
+  {
+    "card_cost": "9",
+    "card_title": "Ants",
+    "card_tags": [
+      "microbe"
+    ],
+    "expansion": null,
+    "card_vp": "1/2"
+  },
+  {
+    "card_cost": "9",
+    "card_title": "Aqueduct Systems",
+    "card_tags": [
+      "building"
+    ],
+    "expansion": "promo-icon",
+    "card_vp": "1"
+  },
+  {
+    "card_cost": "18",
+    "card_title": "Aquifer Pumping",
+    "card_tags": [
+      "building"
+    ],
+    "expansion": null,
+    "card_vp": null
+  },
+  {
+    "card_cost": "6",
+    "card_title": "ArchaeBacteria",
+    "card_tags": [
+      "microbe"
+    ],
+    "expansion": null,
+    "card_vp": null
+  },
+  {
+    "card_cost": "12",
+    "card_title": "Archimedes Hydroponics Station",
+    "card_tags": [
+      "plant"
+    ],
+    "expansion": "moon-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "12",
+    "card_title": "Arctic Algae",
+    "card_tags": [
+      "plant"
+    ],
+    "expansion": null,
+    "card_vp": null
+  },
+  {
+    "card_cost": "15",
+    "card_title": "Aristarchus Road Network",
+    "card_tags": [
+      "moon"
+    ],
+    "expansion": "moon-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "16",
+    "card_title": "Artesian Aquifer",
+    "card_tags": [
+      "building"
+    ],
+    "expansion": "underworld-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "15",
+    "card_title": "Artificial Lake",
+    "card_tags": [
+      "building"
+    ],
+    "expansion": null,
+    "card_vp": "1"
+  },
+  {
+    "card_cost": "12",
+    "card_title": "Artificial Photosynthesis",
+    "card_tags": [
+      "science"
+    ],
+    "expansion": null,
+    "card_vp": null
+  },
+  {
+    "card_cost": "14",
+    "card_title": "Asteroid",
+    "card_tags": [
+      "space",
+      "event"
+    ],
+    "expansion": null,
+    "card_vp": null
+  },
+  {
+    "card_cost": "13",
+    "card_title": "Asteroid Deflection System",
+    "card_tags": [
+      "space",
+      "earth",
+      "building"
+    ],
+    "expansion": "promo-icon",
+    "card_vp": "1/"
+  },
+  {
+    "card_cost": "16",
+    "card_title": "Asteroid Hollowing",
+    "card_tags": [
+      "space"
+    ],
+    "expansion": "promo-icon",
+    "card_vp": "1/2"
+  },
+  {
+    "card_cost": "30",
+    "card_title": "Asteroid Mining",
+    "card_tags": [
+      "jovian",
+      "space"
+    ],
+    "expansion": null,
+    "card_vp": "2"
+  },
+  {
+    "card_cost": "13",
+    "card_title": "Asteroid Mining Consortium",
+    "card_tags": [
+      "jovian"
+    ],
+    "expansion": "corpera-icon",
+    "card_vp": "1"
+  },
+  {
+    "card_cost": "17",
+    "card_title": "Asteroid Resources",
+    "card_tags": [
+      "jovian",
+      "space"
+    ],
+    "expansion": "pathfinders-icon",
+    "card_vp": "1"
+  },
+  {
+    "card_cost": "10",
+    "card_title": "Asteroid Rights",
+    "card_tags": [
+      "earth",
+      "space"
+    ],
+    "expansion": "promo-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "7",
+    "card_title": "Astra Mechanica",
+    "card_tags": [
+      "science"
+    ],
+    "expansion": "promo-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "10",
+    "card_title": "Atalanta Planitia Lab",
+    "card_tags": [
+      "venus",
+      "science"
+    ],
+    "expansion": "venus-icon",
+    "card_vp": "2"
+  },
+  {
+    "card_cost": "15",
+    "card_title": "Atmo Collectors",
+    "card_tags": [],
+    "expansion": "colonies-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "22",
+    "card_title": "Atmoscoop",
+    "card_tags": [
+      "jovian",
+      "space"
+    ],
+    "expansion": "venus-icon",
+    "card_vp": "1"
+  },
+  {
+    "card_cost": "10",
+    "card_title": "Bactoviral Research",
+    "card_tags": [
+      "microbe",
+      "science"
+    ],
+    "expansion": "promo-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "0",
+    "card_title": "Banned Delegate",
+    "card_tags": [
+      "event"
+    ],
+    "expansion": "turmoil-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "8",
+    "card_title": "Battery Factory",
+    "card_tags": [
+      "power",
+      "building"
+    ],
+    "expansion": "underworld-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "32",
+    "card_title": "Beam From A Thorium Asteroid",
+    "card_tags": [
+      "jovian",
+      "space",
+      "power"
+    ],
+    "expansion": null,
+    "card_vp": "1"
+  },
+  {
+    "card_cost": "13",
+    "card_title": "Behemoth Excavator",
+    "card_tags": [
+      "building"
+    ],
+    "expansion": "underworld-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "10",
+    "card_title": "Behold The Emperor! (III)",
+    "card_tags": [
+      "earth",
+      "event"
+    ],
+    "expansion": "starwars-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "27",
+    "card_title": "Big Asteroid",
+    "card_tags": [
+      "space",
+      "event"
+    ],
+    "expansion": null,
+    "card_vp": null
+  },
+  {
+    "card_cost": "7",
+    "card_title": "Bio Printing Facility",
+    "card_tags": [
+      "building"
+    ],
+    "expansion": "promo-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "12",
+    "card_title": "Bio-Fertilizer Facility",
+    "card_tags": [
+      "microbe",
+      "building"
+    ],
+    "expansion": "ares-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "7",
+    "card_title": "Biobatteries",
+    "card_tags": [
+      "power",
+      "microbe"
+    ],
+    "expansion": "underworld-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "7",
+    "card_title": "Bioengineering Enclosure",
+    "card_tags": [
+      "animal"
+    ],
+    "expansion": "ares-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "4",
+    "card_title": "Biomass Combustors",
+    "card_tags": [
+      "power",
+      "building"
+    ],
+    "expansion": null,
+    "card_vp": "-1"
+  },
+  {
+    "card_cost": "10",
+    "card_title": "Birds",
+    "card_tags": [
+      "animal"
+    ],
+    "expansion": null,
+    "card_vp": "1/"
+  },
+  {
+    "card_cost": "15",
+    "card_title": "Black Polar Dust",
+    "card_tags": [],
+    "expansion": null,
+    "card_vp": null
+  },
+  {
+    "card_cost": "14",
+    "card_title": "Botanical Experience",
+    "card_tags": [
+      "plant",
+      "mars",
+      "science"
+    ],
+    "expansion": "pathfinders-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "11",
+    "card_title": "Breathing Filters",
+    "card_tags": [
+      "science"
+    ],
+    "expansion": null,
+    "card_vp": "2"
+  },
+  {
+    "card_cost": "16",
+    "card_title": "Breeding Farms",
+    "card_tags": [
+      "science",
+      "animal",
+      "building"
+    ],
+    "expansion": "pathfinders-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "7",
+    "card_title": "Bribed Committee",
+    "card_tags": [
+      "earth",
+      "event"
+    ],
+    "expansion": "corpera-icon",
+    "card_vp": "-2"
+  },
+  {
+    "card_cost": "6",
+    "card_title": "Building Industries",
+    "card_tags": [
+      "building"
+    ],
+    "expansion": "corpera-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "10",
+    "card_title": "Bushes",
+    "card_tags": [
+      "plant"
+    ],
+    "expansion": null,
+    "card_vp": null
+  },
+  {
+    "card_cost": "7",
+    "card_title": "Business Contacts",
+    "card_tags": [
+      "earth",
+      "event"
+    ],
+    "expansion": "corpera-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "4",
+    "card_title": "Business Network",
+    "card_tags": [
+      "earth"
+    ],
+    "expansion": "corpera-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "8",
+    "card_title": "Butterfly Effect",
+    "card_tags": [
+      "event"
+    ],
+    "expansion": "ares-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "24",
+    "card_title": "Callisto Penal Mines",
+    "card_tags": [
+      "jovian",
+      "space"
+    ],
+    "expansion": "corpera-icon",
+    "card_vp": "2"
+  },
+  {
+    "card_cost": "4",
+    "card_title": "Canyon Survey",
+    "card_tags": [
+      "science",
+      "event"
+    ],
+    "expansion": "underworld-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "26",
+    "card_title": "Capital",
+    "card_tags": [
+      "city",
+      "building"
+    ],
+    "expansion": null,
+    "card_vp": "1/*"
+  },
+  {
+    "card_cost": "26",
+    "card_title": "Capital",
+    "card_tags": [
+      "city",
+      "building"
+    ],
+    "expansion": "ares-icon",
+    "card_vp": "1/*"
+  },
+  {
+    "card_cost": "14",
+    "card_title": "Carbon Nanosystems",
+    "card_tags": [
+      "science",
+      "building"
+    ],
+    "expansion": "promo-icon",
+    "card_vp": "1"
+  },
+  {
+    "card_cost": "6",
+    "card_title": "Carbonate Processing",
+    "card_tags": [
+      "building"
+    ],
+    "expansion": null,
+    "card_vp": null
+  },
+  {
+    "card_cost": "3",
+    "card_title": "Caretaker Contract",
+    "card_tags": [],
+    "expansion": "corpera-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "8",
+    "card_title": "Cartel",
+    "card_tags": [
+      "earth"
+    ],
+    "expansion": "corpera-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "15",
+    "card_title": "Casino",
+    "card_tags": [
+      "building",
+      "crime"
+    ],
+    "expansion": "underworld-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "5",
+    "card_title": "Casinos",
+    "card_tags": [
+      "building"
+    ],
+    "expansion": "promo-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "23",
+    "card_title": "Cassini Station",
+    "card_tags": [
+      "power",
+      "science",
+      "space"
+    ],
+    "expansion": "pathfinders-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "16",
+    "card_title": "Cave City",
+    "card_tags": [
+      "building",
+      "city"
+    ],
+    "expansion": "underworld-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "1",
+    "card_title": "CEO's Favorite Project",
+    "card_tags": [
+      "event"
+    ],
+    "expansion": "corpera-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "36",
+    "card_title": "Ceres Spaceport",
+    "card_tags": [
+      "jovian",
+      "jovian",
+      "city",
+      "space"
+    ],
+    "expansion": "pathfinders-icon",
+    "card_vp": "1"
+  },
+  {
+    "card_cost": "12",
+    "card_title": "Ceres Tech Market",
+    "card_tags": [
+      "science",
+      "space"
+    ],
+    "expansion": "prelude2-icon",
+    "card_vp": "1"
+  },
+  {
+    "card_cost": "7",
+    "card_title": "Charity Donation",
+    "card_tags": [
+      "mars",
+      "event"
+    ],
+    "expansion": "pathfinders-icon",
+    "card_vp": "1"
+  },
+  {
+    "card_cost": "18",
+    "card_title": "Chemical Factory",
+    "card_tags": [
+      "crime",
+      "building"
+    ],
+    "expansion": "underworld-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "7",
+    "card_title": "City Parks",
+    "card_tags": [
+      "plant"
+    ],
+    "expansion": "promo-icon",
+    "card_vp": "2"
+  },
+  {
+    "card_cost": "25",
+    "card_title": "Class-action Lawsuit",
+    "card_tags": [
+      "earth",
+      "event"
+    ],
+    "expansion": "underworld-icon",
+    "card_vp": "3"
+  },
+  {
+    "card_cost": "12",
+    "card_title": "Clone Troopers (II)",
+    "card_tags": [
+      "science"
+    ],
+    "expansion": "starwars-icon",
+    "card_vp": "1/"
+  },
+  {
+    "card_cost": "5",
+    "card_title": "Cloud City (V)",
+    "card_tags": [
+      "venus"
+    ],
+    "expansion": "starwars-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "11",
+    "card_title": "Cloud Seeding",
+    "card_tags": [],
+    "expansion": null,
+    "card_vp": null
+  },
+  {
+    "card_cost": "11",
+    "card_title": "Cloud Tourism",
+    "card_tags": [
+      "jovian",
+      "venus"
+    ],
+    "expansion": "prelude2-icon",
+    "card_vp": "1/3"
+  },
+  {
+    "card_cost": "4",
+    "card_title": "Colonial Envoys",
+    "card_tags": [
+      "event"
+    ],
+    "expansion": "prelude2-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "10",
+    "card_title": "Colonial Representation",
+    "card_tags": [],
+    "expansion": "prelude2-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "12",
+    "card_title": "Colonist Shuttles",
+    "card_tags": [
+      "space"
+    ],
+    "expansion": "moon-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "8",
+    "card_title": "Colonizer Training Camp",
+    "card_tags": [
+      "jovian",
+      "building"
+    ],
+    "expansion": null,
+    "card_vp": "2"
+  },
+  {
+    "card_cost": "21",
+    "card_title": "Comet",
+    "card_tags": [
+      "space",
+      "event"
+    ],
+    "expansion": null,
+    "card_vp": null
+  },
+  {
+    "card_cost": "17",
+    "card_title": "Comet Aiming",
+    "card_tags": [
+      "space"
+    ],
+    "expansion": "promo-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "11",
+    "card_title": "Comet for Venus",
+    "card_tags": [
+      "space",
+      "event"
+    ],
+    "expansion": "venus-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "16",
+    "card_title": "Commercial District",
+    "card_tags": [
+      "building"
+    ],
+    "expansion": "corpera-icon",
+    "card_vp": "1/*"
+  },
+  {
+    "card_cost": "16",
+    "card_title": "Commercial District",
+    "card_tags": [
+      "building"
+    ],
+    "expansion": "ares-icon",
+    "card_vp": "1/"
+  },
+  {
+    "card_cost": "8",
+    "card_title": "Communication Center",
+    "card_tags": [
+      "science",
+      "mars",
+      "building"
+    ],
+    "expansion": "pathfinders-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "13",
+    "card_title": "Community Services",
+    "card_tags": [],
+    "expansion": "colonies-icon",
+    "card_vp": "1"
+  },
+  {
+    "card_cost": "5",
+    "card_title": "Conscription",
+    "card_tags": [
+      "earth",
+      "event"
+    ],
+    "expansion": "colonies-icon",
+    "card_vp": "-1"
+  },
+  {
+    "card_cost": "13",
+    "card_title": "Controlled Bloom",
+    "card_tags": [
+      "microbe",
+      "plant",
+      "event"
+    ],
+    "expansion": "pathfinders-icon",
+    "card_vp": "1"
+  },
+  {
+    "card_cost": "15",
+    "card_title": "Convoy From Europa",
+    "card_tags": [
+      "space",
+      "event"
+    ],
+    "expansion": null,
+    "card_vp": null
+  },
+  {
+    "card_cost": "5",
+    "card_title": "Coordinated Raid",
+    "card_tags": [
+      "event"
+    ],
+    "expansion": "pathfinders-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "8",
+    "card_title": "Copernicus Solar Arrays",
+    "card_tags": [
+      "power",
+      "space"
+    ],
+    "expansion": "moon-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "36",
+    "card_title": "Copernicus Tower",
+    "card_tags": [
+      "science",
+      "moon"
+    ],
+    "expansion": "moon-icon",
+    "card_vp": "1/"
+  },
+  {
+    "card_cost": "10",
+    "card_title": "Corona Extractor",
+    "card_tags": [
+      "space",
+      "power"
+    ],
+    "expansion": "colonies-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "5",
+    "card_title": "Corporate Blackmail",
+    "card_tags": [
+      "crime",
+      "event"
+    ],
+    "expansion": "underworld-icon",
+    "card_vp": "-1"
+  },
+  {
+    "card_cost": "11",
+    "card_title": "Corporate Stronghold",
+    "card_tags": [
+      "city",
+      "building"
+    ],
+    "expansion": "corpera-icon",
+    "card_vp": "-2"
+  },
+  {
+    "card_cost": "10",
+    "card_title": "Corporate Theft",
+    "card_tags": [
+      "crime"
+    ],
+    "expansion": "underworld-icon",
+    "card_vp": "-1"
+  },
+  {
+    "card_cost": "8",
+    "card_title": "Corroder Suits",
+    "card_tags": [
+      "venus"
+    ],
+    "expansion": "venus-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "3",
+    "card_title": "Cosmic Radiation",
+    "card_tags": [
+      "moon",
+      "event"
+    ],
+    "expansion": "moon-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "4",
+    "card_title": "Crash Site Cleanup",
+    "card_tags": [
+      "event"
+    ],
+    "expansion": "promo-icon",
+    "card_vp": "1"
+  },
+  {
+    "card_cost": "20",
+    "card_title": "Crashlanding",
+    "card_tags": [
+      "event"
+    ],
+    "expansion": "pathfinders-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "5",
+    "card_title": "Crater Survey",
+    "card_tags": [
+      "science",
+      "event"
+    ],
+    "expansion": "underworld-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "10",
+    "card_title": "Cryo-Sleep",
+    "card_tags": [
+      "science"
+    ],
+    "expansion": "colonies-icon",
+    "card_vp": "1"
+  },
+  {
+    "card_cost": "6",
+    "card_title": "Cryptocurrency",
+    "card_tags": [
+      "power"
+    ],
+    "expansion": "pathfinders-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "18",
+    "card_title": "Cultivation of Venus",
+    "card_tags": [
+      "plant",
+      "venus"
+    ],
+    "expansion": "pathfinders-icon",
+    "card_vp": "1/2"
+  },
+  {
+    "card_cost": "20",
+    "card_title": "Cultural Metropolis",
+    "card_tags": [
+      "city",
+      "building"
+    ],
+    "expansion": "turmoil-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "16",
+    "card_title": "Cupola City",
+    "card_tags": [
+      "city",
+      "building"
+    ],
+    "expansion": null,
+    "card_vp": null
+  },
+  {
+    "card_cost": "2",
+    "card_title": "Cut-throat Budgeting",
+    "card_tags": [
+      "crime"
+    ],
+    "expansion": "underworld-icon",
+    "card_vp": "-1"
+  },
+  {
+    "card_cost": "12",
+    "card_title": "Cutting Edge Technology",
+    "card_tags": [
+      "science"
+    ],
+    "expansion": "promo-icon",
+    "card_vp": "1"
+  },
+  {
+    "card_cost": "12",
+    "card_title": "Cyanobacteria",
+    "card_tags": [
+      "microbe",
+      "mars"
+    ],
+    "expansion": "pathfinders-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "16",
+    "card_title": "Cyberia Systems",
+    "card_tags": [],
+    "expansion": "promo-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "11",
+    "card_title": "Darkside Incubation Plant",
+    "card_tags": [
+      "microbe",
+      "moon"
+    ],
+    "expansion": "moon-icon",
+    "card_vp": "1/2"
+  },
+  {
+    "card_cost": "20",
+    "card_title": "Darkside Meteor Bombardment",
+    "card_tags": [
+      "space",
+      "event"
+    ],
+    "expansion": "moon-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "18",
+    "card_title": "Darkside Mining Syndicate",
+    "card_tags": [
+      "moon",
+      "space"
+    ],
+    "expansion": "moon-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "12",
+    "card_title": "Darkside Observatory",
+    "card_tags": [
+      "science"
+    ],
+    "expansion": "moon-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "17",
+    "card_title": "Darkside Smugglers' Union",
+    "card_tags": [
+      "space"
+    ],
+    "expansion": "moon-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "5",
+    "card_title": "Data Leak",
+    "card_tags": [
+      "event"
+    ],
+    "expansion": "pathfinders-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "15",
+    "card_title": "Dawn City",
+    "card_tags": [
+      "city",
+      "space"
+    ],
+    "expansion": "venus-icon",
+    "card_vp": "3"
+  },
+  {
+    "card_cost": "20",
+    "card_title": "Declaration of Independence",
+    "card_tags": [
+      "mars",
+      "event"
+    ],
+    "expansion": "pathfinders-icon",
+    "card_vp": "4"
+  },
+  {
+    "card_cost": "5",
+    "card_title": "Decomposers",
+    "card_tags": [
+      "microbe"
+    ],
+    "expansion": null,
+    "card_vp": "1/3"
+  },
+  {
+    "card_cost": "4",
+    "card_title": "Deep Foundations",
+    "card_tags": [
+      "city",
+      "building"
+    ],
+    "expansion": "underworld-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "18",
+    "card_title": "Deep Lunar Mining",
+    "card_tags": [
+      "moon"
+    ],
+    "expansion": "moon-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "13",
+    "card_title": "Deep Well Heating",
+    "card_tags": [
+      "power",
+      "building"
+    ],
+    "expansion": null,
+    "card_vp": null
+  },
+  {
+    "card_cost": "11",
+    "card_title": "Deepmining",
+    "card_tags": [
+      "building"
+    ],
+    "expansion": "underworld-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "6",
+    "card_title": "Deepnuking",
+    "card_tags": [
+      "event"
+    ],
+    "expansion": "underworld-icon",
+    "card_vp": "-1"
+  },
+  {
+    "card_cost": "31",
+    "card_title": "Deimos Down",
+    "card_tags": [
+      "space",
+      "event"
+    ],
+    "expansion": null,
+    "card_vp": null
+  },
+  {
+    "card_cost": "31",
+    "card_title": "Deimos Down",
+    "card_tags": [
+      "space",
+      "event"
+    ],
+    "expansion": "ares-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "31",
+    "card_title": "Deimos Down",
+    "card_tags": [
+      "space",
+      "event"
+    ],
+    "expansion": "promo-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "16",
+    "card_title": "Designed Microorganisms",
+    "card_tags": [
+      "science",
+      "microbe"
+    ],
+    "expansion": null,
+    "card_vp": null
+  },
+  {
+    "card_cost": "13",
+    "card_title": "Designed Organisms",
+    "card_tags": [
+      "science",
+      "plant",
+      "mars"
+    ],
+    "expansion": "pathfinders-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "1",
+    "card_title": "Desperate Measures",
+    "card_tags": [
+      "event"
+    ],
+    "expansion": "ares-icon",
+    "card_vp": "-2"
+  },
+  {
+    "card_cost": "5",
+    "card_title": "Detective TV Series",
+    "card_tags": [
+      "earth"
+    ],
+    "expansion": "underworld-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "11",
+    "card_title": "Deuterium Export",
+    "card_tags": [
+      "space",
+      "venus",
+      "power"
+    ],
+    "expansion": "venus-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "11",
+    "card_title": "Development Center",
+    "card_tags": [
+      "science",
+      "building"
+    ],
+    "expansion": "corpera-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "7",
+    "card_title": "Diaspora Movement",
+    "card_tags": [
+      "jovian"
+    ],
+    "expansion": "turmoil-icon",
+    "card_vp": "1"
+  },
+  {
+    "card_cost": "1",
+    "card_title": "Directed Heat Usage",
+    "card_tags": [],
+    "expansion": "promo-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "8",
+    "card_title": "Directed Impactors",
+    "card_tags": [
+      "space"
+    ],
+    "expansion": "promo-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "11",
+    "card_title": "Dirigibles",
+    "card_tags": [
+      "venus"
+    ],
+    "expansion": "venus-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "1",
+    "card_title": "Diversity Support",
+    "card_tags": [
+      "event"
+    ],
+    "expansion": "promo-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "24",
+    "card_title": "Domed Crater",
+    "card_tags": [
+      "city",
+      "building"
+    ],
+    "expansion": null,
+    "card_vp": "1"
+  },
+  {
+    "card_cost": "8",
+    "card_title": "Dusk Laser Mining",
+    "card_tags": [
+      "space"
+    ],
+    "expansion": "promo-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "2",
+    "card_title": "Dust Seals",
+    "card_tags": [],
+    "expansion": null,
+    "card_vp": "1"
+  },
+  {
+    "card_cost": "17",
+    "card_title": "Dust Storm",
+    "card_tags": [
+      "mars",
+      "event"
+    ],
+    "expansion": "pathfinders-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "28",
+    "card_title": "Dyson Screens",
+    "card_tags": [
+      "science",
+      "venus",
+      "power",
+      "space"
+    ],
+    "expansion": "pathfinders-icon",
+    "card_vp": "1"
+  },
+  {
+    "card_cost": "15",
+    "card_title": "Early Expedition",
+    "card_tags": [
+      "science",
+      "space",
+      "city"
+    ],
+    "expansion": "pathfinders-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "23",
+    "card_title": "Earth Catapult",
+    "card_tags": [
+      "earth"
+    ],
+    "expansion": "corpera-icon",
+    "card_vp": "2"
+  },
+  {
+    "card_cost": "43",
+    "card_title": "Earth Elevator",
+    "card_tags": [
+      "space",
+      "earth"
+    ],
+    "expansion": "colonies-icon",
+    "card_vp": "4"
+  },
+  {
+    "card_cost": "16",
+    "card_title": "Earth Embassy",
+    "card_tags": [
+      "moon",
+      "earth"
+    ],
+    "expansion": "moon-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "1",
+    "card_title": "Earth Office",
+    "card_tags": [
+      "earth"
+    ],
+    "expansion": "corpera-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "10",
+    "card_title": "Earthquake Machine",
+    "card_tags": [
+      "science"
+    ],
+    "expansion": "underworld-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "9",
+    "card_title": "Ecological Survey",
+    "card_tags": [
+      "science"
+    ],
+    "expansion": "ares-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "12",
+    "card_title": "Ecological Zone",
+    "card_tags": [
+      "animal",
+      "plant"
+    ],
+    "expansion": null,
+    "card_vp": "1/2"
+  },
+  {
+    "card_cost": "11",
+    "card_title": "Ecological Zone",
+    "card_tags": [
+      "animal",
+      "plant"
+    ],
+    "expansion": "ares-icon",
+    "card_vp": "1/2"
+  },
+  {
+    "card_cost": "21",
+    "card_title": "Ecology Research",
+    "card_tags": [
+      "science",
+      "plant",
+      "animal",
+      "microbe"
+    ],
+    "expansion": "colonies-icon",
+    "card_vp": "1"
+  },
+  {
+    "card_cost": "8",
+    "card_title": "Economic Espionage",
+    "card_tags": [
+      "earth"
+    ],
+    "expansion": "pathfinders-icon",
+    "card_vp": "1/3"
+  },
+  {
+    "card_cost": "9",
+    "card_title": "Economic Help",
+    "card_tags": [
+      "event"
+    ],
+    "expansion": "pathfinders-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "17",
+    "card_title": "Electro Catapult",
+    "card_tags": [
+      "building"
+    ],
+    "expansion": "corpera-icon",
+    "card_vp": "1"
+  },
+  {
+    "card_cost": "3",
+    "card_title": "Energy Market",
+    "card_tags": [
+      "power"
+    ],
+    "expansion": "promo-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "15",
+    "card_title": "Energy Saving",
+    "card_tags": [
+      "power"
+    ],
+    "expansion": null,
+    "card_vp": null
+  },
+  {
+    "card_cost": "3",
+    "card_title": "Energy Tapping",
+    "card_tags": [
+      "power"
+    ],
+    "expansion": "corpera-icon",
+    "card_vp": "-1"
+  },
+  {
+    "card_cost": "1",
+    "card_title": "Envoys From Venus",
+    "card_tags": [
+      "venus",
+      "event"
+    ],
+    "expansion": "prelude2-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "16",
+    "card_title": "Eos Chasma National Park",
+    "card_tags": [
+      "plant",
+      "building"
+    ],
+    "expansion": null,
+    "card_vp": "1"
+  },
+  {
+    "card_cost": "11",
+    "card_title": "Equatorial Magnetizer",
+    "card_tags": [
+      "building"
+    ],
+    "expansion": null,
+    "card_vp": null
+  },
+  {
+    "card_cost": "5",
+    "card_title": "Event Analysts",
+    "card_tags": [
+      "science"
+    ],
+    "expansion": "turmoil-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "8",
+    "card_title": "Excavator Leasing",
+    "card_tags": [
+      "building"
+    ],
+    "expansion": "underworld-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "16",
+    "card_title": "Expedition to the Surface - Venus",
+    "card_tags": [
+      "venus",
+      "event"
+    ],
+    "expansion": "pathfinders-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "10",
+    "card_title": "Expedition Vehicles",
+    "card_tags": [
+      "science"
+    ],
+    "expansion": "underworld-icon",
+    "card_vp": "1"
+  },
+  {
+    "card_cost": "6",
+    "card_title": "Exploitation Of Venus",
+    "card_tags": [
+      "venus",
+      "crime"
+    ],
+    "expansion": "underworld-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "6",
+    "card_title": "Export Convoy",
+    "card_tags": [
+      "space",
+      "event"
+    ],
+    "expansion": "underworld-icon",
+    "card_vp": "-1"
+  },
+  {
+    "card_cost": "21",
+    "card_title": "Extractor Balloons",
+    "card_tags": [
+      "venus"
+    ],
+    "expansion": "venus-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "13",
+    "card_title": "Extreme-Cold Fungus",
+    "card_tags": [
+      "microbe"
+    ],
+    "expansion": null,
+    "card_vp": null
+  },
+  {
+    "card_cost": "3",
+    "card_title": "Extremophiles",
+    "card_tags": [
+      "venus",
+      "microbe"
+    ],
+    "expansion": "venus-icon",
+    "card_vp": "1/3"
+  },
+  {
+    "card_cost": "14",
+    "card_title": "Fabricated Scandal",
+    "card_tags": [
+      "crime",
+      "event"
+    ],
+    "expansion": "underworld-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "12",
+    "card_title": "Family Connections",
+    "card_tags": [
+      "crime",
+      "event"
+    ],
+    "expansion": "underworld-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "16",
+    "card_title": "Farming",
+    "card_tags": [
+      "plant"
+    ],
+    "expansion": null,
+    "card_vp": "2"
+  },
+  {
+    "card_cost": "29",
+    "card_title": "Field-Capped City",
+    "card_tags": [
+      "city",
+      "building",
+      "power"
+    ],
+    "expansion": "promo-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "9",
+    "card_title": "Fish",
+    "card_tags": [
+      "animal"
+    ],
+    "expansion": null,
+    "card_vp": "1/"
+  },
+  {
+    "card_cost": "8",
+    "card_title": "Flat Mars Theory",
+    "card_tags": [
+      "earth"
+    ],
+    "expansion": "pathfinders-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "3",
+    "card_title": "Floater Leasing",
+    "card_tags": [],
+    "expansion": "colonies-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "2",
+    "card_title": "Floater Prototypes",
+    "card_tags": [
+      "science",
+      "event"
+    ],
+    "expansion": "colonies-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "7",
+    "card_title": "Floater Technology",
+    "card_tags": [
+      "science"
+    ],
+    "expansion": "colonies-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "7",
+    "card_title": "Floater-Urbanism",
+    "card_tags": [
+      "venus"
+    ],
+    "expansion": "pathfinders-icon",
+    "card_vp": "1/"
+  },
+  {
+    "card_cost": "5",
+    "card_title": "Floating Habs",
+    "card_tags": [
+      "venus"
+    ],
+    "expansion": "venus-icon",
+    "card_vp": "1/2"
+  },
+  {
+    "card_cost": "7",
+    "card_title": "Floating Refinery",
+    "card_tags": [
+      "venus"
+    ],
+    "expansion": "prelude2-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "7",
+    "card_title": "Flooding",
+    "card_tags": [
+      "event"
+    ],
+    "expansion": null,
+    "card_vp": "-1"
+  },
+  {
+    "card_cost": "4",
+    "card_title": "Floyd Continuum",
+    "card_tags": [
+      "science"
+    ],
+    "expansion": "promo-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "12",
+    "card_title": "Food Factory",
+    "card_tags": [
+      "building"
+    ],
+    "expansion": null,
+    "card_vp": "1"
+  },
+  {
+    "card_cost": "8",
+    "card_title": "Forced Precipitation",
+    "card_tags": [
+      "venus"
+    ],
+    "expansion": "venus-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "15",
+    "card_title": "Forest Moon (VI)",
+    "card_tags": [
+      "plant",
+      "animal"
+    ],
+    "expansion": "starwars-icon",
+    "card_vp": "1"
+  },
+  {
+    "card_cost": "7",
+    "card_title": "Forest Tunnels",
+    "card_tags": [
+      "plant"
+    ],
+    "expansion": "underworld-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "14",
+    "card_title": "Freyja Biodomes",
+    "card_tags": [
+      "plant",
+      "venus"
+    ],
+    "expansion": "venus-icon",
+    "card_vp": "2"
+  },
+  {
+    "card_cost": "10",
+    "card_title": "Friends in High Places",
+    "card_tags": [
+      "crime",
+      "earth"
+    ],
+    "expansion": "underworld-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "11",
+    "card_title": "Frontier Town",
+    "card_tags": [
+      "city",
+      "building"
+    ],
+    "expansion": "prelude2-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "6",
+    "card_title": "Fuel Factory",
+    "card_tags": [
+      "building"
+    ],
+    "expansion": "corpera-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "1",
+    "card_title": "Fueled Generators",
+    "card_tags": [
+      "power",
+      "building"
+    ],
+    "expansion": null,
+    "card_vp": null
+  },
+  {
+    "card_cost": "14",
+    "card_title": "Fusion Power",
+    "card_tags": [
+      "science",
+      "power",
+      "building"
+    ],
+    "expansion": null,
+    "card_vp": null
+  },
+  {
+    "card_cost": "20",
+    "card_title": "Gaia City",
+    "card_tags": [
+      "plant",
+      "building",
+      "city"
+    ],
+    "expansion": "underworld-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "15",
+    "card_title": "Galilean Waystation",
+    "card_tags": [
+      "space"
+    ],
+    "expansion": "colonies-icon",
+    "card_vp": "1"
+  },
+  {
+    "card_cost": "20",
+    "card_title": "Ganymede Colony",
+    "card_tags": [
+      "jovian",
+      "space",
+      "city"
+    ],
+    "expansion": null,
+    "card_vp": "1/"
+  },
+  {
+    "card_cost": "12",
+    "card_title": "Gas Trust",
+    "card_tags": [
+      "crime"
+    ],
+    "expansion": "underworld-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "12",
+    "card_title": "Gene Repair",
+    "card_tags": [
+      "science"
+    ],
+    "expansion": "corpera-icon",
+    "card_vp": "2"
+  },
+  {
+    "card_cost": "13",
+    "card_title": "Geodesic Tents",
+    "card_tags": [
+      "plant",
+      "city",
+      "moon"
+    ],
+    "expansion": "moon-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "18",
+    "card_title": "Geological Expedition",
+    "card_tags": [
+      "mars",
+      "science"
+    ],
+    "expansion": "pathfinders-icon",
+    "card_vp": "2"
+  },
+  {
+    "card_cost": "8",
+    "card_title": "Geological Survey",
+    "card_tags": [
+      "science"
+    ],
+    "expansion": "ares-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "6",
+    "card_title": "Geologist Team",
+    "card_tags": [
+      "science"
+    ],
+    "expansion": "underworld-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "8",
+    "card_title": "Geoscan Satellite",
+    "card_tags": [
+      "science",
+      "space"
+    ],
+    "expansion": "underworld-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "14",
+    "card_title": "Geothermal Network",
+    "card_tags": [
+      "building"
+    ],
+    "expansion": "underworld-icon",
+    "card_vp": "1"
+  },
+  {
+    "card_cost": "11",
+    "card_title": "Geothermal Power",
+    "card_tags": [
+      "power",
+      "building"
+    ],
+    "expansion": null,
+    "card_vp": null
+  },
+  {
+    "card_cost": "11",
+    "card_title": "GHG Factories",
+    "card_tags": [
+      "building"
+    ],
+    "expansion": null,
+    "card_vp": null
+  },
+  {
+    "card_cost": "23",
+    "card_title": "GHG Import From Venus",
+    "card_tags": [
+      "space",
+      "venus",
+      "event"
+    ],
+    "expansion": "venus-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "8",
+    "card_title": "GHG Producing Bacteria",
+    "card_tags": [
+      "science",
+      "microbe"
+    ],
+    "expansion": null,
+    "card_vp": null
+  },
+  {
+    "card_cost": "3",
+    "card_title": "GHG Shipment",
+    "card_tags": [
+      "space",
+      "event"
+    ],
+    "expansion": "prelude2-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "36",
+    "card_title": "Giant Ice Asteroid",
+    "card_tags": [
+      "space",
+      "event"
+    ],
+    "expansion": null,
+    "card_vp": null
+  },
+  {
+    "card_cost": "27",
+    "card_title": "Giant Solar Shade",
+    "card_tags": [
+      "space",
+      "venus"
+    ],
+    "expansion": "venus-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "17",
+    "card_title": "Giant Space Mirror",
+    "card_tags": [
+      "power",
+      "space"
+    ],
+    "expansion": null,
+    "card_vp": null
+  },
+  {
+    "card_cost": "2",
+    "card_title": "Global Audit",
+    "card_tags": [
+      "earth",
+      "event"
+    ],
+    "expansion": "underworld-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "3",
+    "card_title": "GMO Contract",
+    "card_tags": [
+      "microbe",
+      "science"
+    ],
+    "expansion": "turmoil-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "13",
+    "card_title": "Grand Luna Academy",
+    "card_tags": [
+      "moon"
+    ],
+    "expansion": "moon-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "11",
+    "card_title": "Grass",
+    "card_tags": [
+      "plant"
+    ],
+    "expansion": null,
+    "card_vp": null
+  },
+  {
+    "card_cost": "12",
+    "card_title": "Great Dam",
+    "card_tags": [
+      "power",
+      "building"
+    ],
+    "expansion": null,
+    "card_vp": "1"
+  },
+  {
+    "card_cost": "15",
+    "card_title": "Great Dam",
+    "card_tags": [
+      "power",
+      "building"
+    ],
+    "expansion": "ares-icon",
+    "card_vp": "1"
+  },
+  {
+    "card_cost": "15",
+    "card_title": "Great Dam",
+    "card_tags": [
+      "power",
+      "building"
+    ],
+    "expansion": "promo-icon",
+    "card_vp": "1"
+  },
+  {
+    "card_cost": "6",
+    "card_title": "Great Escarpment Consortium",
+    "card_tags": [],
+    "expansion": "corpera-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "6",
+    "card_title": "Greenhouses",
+    "card_tags": [
+      "plant",
+      "building"
+    ],
+    "expansion": null,
+    "card_vp": null
+  },
+  {
+    "card_cost": "4",
+    "card_title": "Grey Market Exploitation",
+    "card_tags": [
+      "crime"
+    ],
+    "expansion": "underworld-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "9",
+    "card_title": "Guerilla Ecologists",
+    "card_tags": [
+      "plant"
+    ],
+    "expansion": "underworld-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "20",
+    "card_title": "Gyropolis",
+    "card_tags": [
+      "city",
+      "building"
+    ],
+    "expansion": "venus-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "5",
+    "card_title": "Habitat 14",
+    "card_tags": [
+      "city",
+      "moon"
+    ],
+    "expansion": "moon-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "3",
+    "card_title": "Hackers",
+    "card_tags": [],
+    "expansion": "corpera-icon",
+    "card_vp": "-1"
+  },
+  {
+    "card_cost": "3",
+    "card_title": "Hackers",
+    "card_tags": [
+      "crime"
+    ],
+    "expansion": "underworld-icon",
+    "card_vp": "-1"
+  },
+  {
+    "card_cost": "4",
+    "card_title": "Harvest",
+    "card_tags": [
+      "plant",
+      "event"
+    ],
+    "expansion": "promo-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "12",
+    "card_title": "HE3 Fusion Plant",
+    "card_tags": [
+      "power",
+      "power",
+      "moon"
+    ],
+    "expansion": "moon-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "7",
+    "card_title": "HE3 Lobbyists",
+    "card_tags": [
+      "moon"
+    ],
+    "expansion": "moon-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "10",
+    "card_title": "HE3 Production Quotas",
+    "card_tags": [
+      "moon",
+      "event"
+    ],
+    "expansion": "moon-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "8",
+    "card_title": "HE3 Refinery",
+    "card_tags": [
+      "moon"
+    ],
+    "expansion": "moon-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "6",
+    "card_title": "Heat Trappers",
+    "card_tags": [
+      "power",
+      "building"
+    ],
+    "expansion": null,
+    "card_vp": "-1"
+  },
+  {
+    "card_cost": "6",
+    "card_title": "Heather",
+    "card_tags": [
+      "plant"
+    ],
+    "expansion": null,
+    "card_vp": null
+  },
+  {
+    "card_cost": "12",
+    "card_title": "Heavy Duty Rovers",
+    "card_tags": [],
+    "expansion": "moon-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "3",
+    "card_title": "Heavy Taxation",
+    "card_tags": [
+      "earth"
+    ],
+    "expansion": "colonies-icon",
+    "card_vp": "-1"
+  },
+  {
+    "card_cost": "10",
+    "card_title": "Heliostat Mirror Array",
+    "card_tags": [
+      "power"
+    ],
+    "expansion": "moon-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "12",
+    "card_title": "Herbivores",
+    "card_tags": [
+      "animal"
+    ],
+    "expansion": null,
+    "card_vp": "1/2"
+  },
+  {
+    "card_cost": "10",
+    "card_title": "Hermetic Order of Mars",
+    "card_tags": [],
+    "expansion": "promo-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "17",
+    "card_title": "Hi-Tech Lab",
+    "card_tags": [
+      "science",
+      "building"
+    ],
+    "expansion": "promo-icon",
+    "card_vp": "1"
+  },
+  {
+    "card_cost": "10",
+    "card_title": "High Temp. Superconductors",
+    "card_tags": [
+      "power",
+      "science"
+    ],
+    "expansion": "pathfinders-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "1",
+    "card_title": "Hired Raiders",
+    "card_tags": [
+      "event"
+    ],
+    "expansion": "corpera-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "1",
+    "card_title": "Hired Raiders",
+    "card_tags": [
+      "crime",
+      "event"
+    ],
+    "expansion": "underworld-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "16",
+    "card_title": "Homeostasis Bureau",
+    "card_tags": [
+      "building"
+    ],
+    "expansion": "promo-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "8",
+    "card_title": "Hospitals",
+    "card_tags": [
+      "building"
+    ],
+    "expansion": "promo-icon",
+    "card_vp": "1"
+  },
+  {
+    "card_cost": "26",
+    "card_title": "Hostile Takeover",
+    "card_tags": [
+      "city",
+      "moon",
+      "event"
+    ],
+    "expansion": "moon-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "10",
+    "card_title": "House Printing",
+    "card_tags": [
+      "building"
+    ],
+    "expansion": "prelude-icon",
+    "card_vp": "1"
+  },
+  {
+    "card_cost": "27",
+    "card_title": "Huygens Observatory",
+    "card_tags": [
+      "science",
+      "space"
+    ],
+    "expansion": "pathfinders-icon",
+    "card_vp": "1"
+  },
+  {
+    "card_cost": "9",
+    "card_title": "Hydrogen Processing Plant",
+    "card_tags": [
+      "building",
+      "power"
+    ],
+    "expansion": "pathfinders-icon",
+    "card_vp": "-1"
+  },
+  {
+    "card_cost": "11",
+    "card_title": "Hydrogen to Venus",
+    "card_tags": [
+      "space",
+      "event"
+    ],
+    "expansion": "venus-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "11",
+    "card_title": "Hypersensitive Silicon Chip Factory",
+    "card_tags": [
+      "building"
+    ],
+    "expansion": "moon-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "11",
+    "card_title": "Hyperspace Drive Prototype",
+    "card_tags": [
+      "science",
+      "space"
+    ],
+    "expansion": "underworld-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "23",
+    "card_title": "Ice Asteroid",
+    "card_tags": [
+      "space",
+      "event"
+    ],
+    "expansion": null,
+    "card_vp": null
+  },
+  {
+    "card_cost": "5",
+    "card_title": "Ice Cap Melting",
+    "card_tags": [
+      "event"
+    ],
+    "expansion": null,
+    "card_vp": null
+  },
+  {
+    "card_cost": "23",
+    "card_title": "Ice Moon Colony",
+    "card_tags": [
+      "space"
+    ],
+    "expansion": "colonies-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "15",
+    "card_title": "Icy Impactors",
+    "card_tags": [
+      "space"
+    ],
+    "expansion": "promo-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "13",
+    "card_title": "Immigrant City",
+    "card_tags": [
+      "city",
+      "building"
+    ],
+    "expansion": null,
+    "card_vp": null
+  },
+  {
+    "card_cost": "31",
+    "card_title": "Immigration Shuttles",
+    "card_tags": [
+      "earth",
+      "space"
+    ],
+    "expansion": null,
+    "card_vp": "1/3"
+  },
+  {
+    "card_cost": "11",
+    "card_title": "Impactor Swarm",
+    "card_tags": [
+      "space",
+      "event"
+    ],
+    "expansion": "colonies-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "9",
+    "card_title": "Import of Advanced GHG",
+    "card_tags": [
+      "earth",
+      "space",
+      "event"
+    ],
+    "expansion": null,
+    "card_vp": null
+  },
+  {
+    "card_cost": "7",
+    "card_title": "Imported GHG",
+    "card_tags": [
+      "earth",
+      "space",
+      "event"
+    ],
+    "expansion": null,
+    "card_vp": null
+  },
+  {
+    "card_cost": "9",
+    "card_title": "Imported Heavy Machinery",
+    "card_tags": [
+      "earth",
+      "space"
+    ],
+    "expansion": "underworld-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "16",
+    "card_title": "Imported Hydrogen",
+    "card_tags": [
+      "earth",
+      "space",
+      "event"
+    ],
+    "expansion": null,
+    "card_vp": null
+  },
+  {
+    "card_cost": "23",
+    "card_title": "Imported Nitrogen",
+    "card_tags": [
+      "earth",
+      "space",
+      "event"
+    ],
+    "expansion": null,
+    "card_vp": null
+  },
+  {
+    "card_cost": "14",
+    "card_title": "Imported Nutrients",
+    "card_tags": [
+      "earth",
+      "space",
+      "event"
+    ],
+    "expansion": "promo-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "12",
+    "card_title": "Improved Moon Concrete",
+    "card_tags": [
+      "moon"
+    ],
+    "expansion": "moon-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "0",
+    "card_title": "Indentured Workers",
+    "card_tags": [
+      "event"
+    ],
+    "expansion": "corpera-icon",
+    "card_vp": "-1"
+  },
+  {
+    "card_cost": "5",
+    "card_title": "Induced Tremor",
+    "card_tags": [
+      "event"
+    ],
+    "expansion": "underworld-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "4",
+    "card_title": "Industrial Center",
+    "card_tags": [
+      "building"
+    ],
+    "expansion": "corpera-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "4",
+    "card_title": "Industrial Center",
+    "card_tags": [
+      "building"
+    ],
+    "expansion": "ares-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "12",
+    "card_title": "Industrial Microbes",
+    "card_tags": [
+      "microbe",
+      "building"
+    ],
+    "expansion": null,
+    "card_vp": null
+  },
+  {
+    "card_cost": "7",
+    "card_title": "Infrastructure Overload",
+    "card_tags": [
+      "power",
+      "crime"
+    ],
+    "expansion": "underworld-icon",
+    "card_vp": "-1"
+  },
+  {
+    "card_cost": "9",
+    "card_title": "Insects",
+    "card_tags": [
+      "microbe"
+    ],
+    "expansion": null,
+    "card_vp": null
+  },
+  {
+    "card_cost": "2",
+    "card_title": "Insulation",
+    "card_tags": [],
+    "expansion": null,
+    "card_vp": null
+  },
+  {
+    "card_cost": "12",
+    "card_title": "Interplanetary Colony Ship",
+    "card_tags": [
+      "space",
+      "earth",
+      "event"
+    ],
+    "expansion": "colonies-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "27",
+    "card_title": "Interplanetary Trade",
+    "card_tags": [
+      "space"
+    ],
+    "expansion": "promo-icon",
+    "card_vp": "1"
+  },
+  {
+    "card_cost": "15",
+    "card_title": "Interplanetary Transport",
+    "card_tags": [
+      "earth",
+      "jovian",
+      "space"
+    ],
+    "expansion": "pathfinders-icon",
+    "card_vp": "1"
+  },
+  {
+    "card_cost": "24",
+    "card_title": "Interstellar Colony Ship",
+    "card_tags": [
+      "earth",
+      "space",
+      "event"
+    ],
+    "expansion": "corpera-icon",
+    "card_vp": "4"
+  },
+  {
+    "card_cost": "2",
+    "card_title": "Invention Contest",
+    "card_tags": [
+      "science",
+      "event"
+    ],
+    "expansion": "corpera-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "9",
+    "card_title": "Inventors' Guild",
+    "card_tags": [
+      "science"
+    ],
+    "expansion": "corpera-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "3",
+    "card_title": "Investigative Journalism",
+    "card_tags": [
+      "earth"
+    ],
+    "expansion": "underworld-icon",
+    "card_vp": "1/"
+  },
+  {
+    "card_cost": "3",
+    "card_title": "Investment Loan",
+    "card_tags": [
+      "earth",
+      "event"
+    ],
+    "expansion": "corpera-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "41",
+    "card_title": "Io Mining Industries",
+    "card_tags": [
+      "jovian",
+      "space"
+    ],
+    "expansion": "corpera-icon",
+    "card_vp": "1/"
+  },
+  {
+    "card_cost": "17",
+    "card_title": "Io Sulphur Research",
+    "card_tags": [
+      "science",
+      "jovian"
+    ],
+    "expansion": "venus-icon",
+    "card_vp": "2"
+  },
+  {
+    "card_cost": "10",
+    "card_title": "Iron Extraction Center",
+    "card_tags": [
+      "building"
+    ],
+    "expansion": "moon-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "11",
+    "card_title": "Ironworks",
+    "card_tags": [
+      "building"
+    ],
+    "expansion": null,
+    "card_vp": null
+  },
+  {
+    "card_cost": "6",
+    "card_title": "Ishtar Expedition",
+    "card_tags": [
+      "venus",
+      "event"
+    ],
+    "expansion": "prelude2-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "5",
+    "card_title": "Ishtar Mining",
+    "card_tags": [
+      "venus"
+    ],
+    "expansion": "venus-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "12",
+    "card_title": "Jet Stream Microscrappers",
+    "card_tags": [
+      "venus"
+    ],
+    "expansion": "venus-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "14",
+    "card_title": "Jovian Embassy",
+    "card_tags": [
+      "jovian",
+      "building"
+    ],
+    "expansion": "promo-icon",
+    "card_vp": "1"
+  },
+  {
+    "card_cost": "2",
+    "card_title": "Jovian Envoys",
+    "card_tags": [
+      "event"
+    ],
+    "expansion": "prelude2-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "20",
+    "card_title": "Jovian Lanterns",
+    "card_tags": [
+      "jovian"
+    ],
+    "expansion": "colonies-icon",
+    "card_vp": "1/2"
+  },
+  {
+    "card_cost": "9",
+    "card_title": "Jupiter Floating Station",
+    "card_tags": [
+      "jovian"
+    ],
+    "expansion": "colonies-icon",
+    "card_vp": "1"
+  },
+  {
+    "card_cost": "10",
+    "card_title": "Kaguya Tech",
+    "card_tags": [
+      "city",
+      "plant"
+    ],
+    "expansion": "promo-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "17",
+    "card_title": "Kelp Farming",
+    "card_tags": [
+      "plant"
+    ],
+    "expansion": null,
+    "card_vp": "1"
+  },
+  {
+    "card_cost": "12",
+    "card_title": "Kickstarter",
+    "card_tags": [
+      "clone"
+    ],
+    "expansion": "pathfinders-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "31",
+    "card_title": "L.T.F. Headquarters",
+    "card_tags": [
+      "space"
+    ],
+    "expansion": "moon-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "21",
+    "card_title": "L.T.F. Privileges",
+    "card_tags": [
+      "moon"
+    ],
+    "expansion": "moon-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "25",
+    "card_title": "L1 Trade Terminal",
+    "card_tags": [
+      "space"
+    ],
+    "expansion": "prelude2-icon",
+    "card_vp": "2"
+  },
+  {
+    "card_cost": "6",
+    "card_title": "Labor Trafficking",
+    "card_tags": [
+      "space",
+      "crime"
+    ],
+    "expansion": "underworld-icon",
+    "card_vp": "-2"
+  },
+  {
+    "card_cost": "9",
+    "card_title": "Lagrange Observatory",
+    "card_tags": [
+      "science",
+      "space"
+    ],
+    "expansion": "corpera-icon",
+    "card_vp": "1"
+  },
+  {
+    "card_cost": "18",
+    "card_title": "Lake Marineris",
+    "card_tags": [],
+    "expansion": null,
+    "card_vp": "2"
+  },
+  {
+    "card_cost": "1",
+    "card_title": "Land Claim",
+    "card_tags": [
+      "event"
+    ],
+    "expansion": "corpera-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "2",
+    "card_title": "Landfill",
+    "card_tags": [
+      "building"
+    ],
+    "expansion": "underworld-icon",
+    "card_vp": "-2"
+  },
+  {
+    "card_cost": "36",
+    "card_title": "Large Convoy",
+    "card_tags": [
+      "earth",
+      "space",
+      "event"
+    ],
+    "expansion": null,
+    "card_vp": "2"
+  },
+  {
+    "card_cost": "4",
+    "card_title": "Last Resort Ingenuity",
+    "card_tags": [
+      "event"
+    ],
+    "expansion": "pathfinders-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "18",
+    "card_title": "Lava Flows",
+    "card_tags": [
+      "event"
+    ],
+    "expansion": null,
+    "card_vp": null
+  },
+  {
+    "card_cost": "18",
+    "card_title": "Lava Flows",
+    "card_tags": [
+      "event"
+    ],
+    "expansion": "ares-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "15",
+    "card_title": "Lava Tube Settlement",
+    "card_tags": [
+      "building",
+      "city"
+    ],
+    "expansion": "prelude-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "2",
+    "card_title": "Law Suit",
+    "card_tags": [
+      "earth",
+      "event"
+    ],
+    "expansion": "promo-icon",
+    "card_vp": "-1"
+  },
+  {
+    "card_cost": "7",
+    "card_title": "Lichen",
+    "card_tags": [
+      "plant"
+    ],
+    "expansion": null,
+    "card_vp": null
+  },
+  {
+    "card_cost": "8",
+    "card_title": "Lightning Harvest",
+    "card_tags": [
+      "power"
+    ],
+    "expansion": "corpera-icon",
+    "card_vp": "1"
+  },
+  {
+    "card_cost": "13",
+    "card_title": "Livestock",
+    "card_tags": [
+      "animal"
+    ],
+    "expansion": null,
+    "card_vp": "1/"
+  },
+  {
+    "card_cost": "11",
+    "card_title": "Lobby Halls",
+    "card_tags": [
+      "clone",
+      "building"
+    ],
+    "expansion": "pathfinders-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "5",
+    "card_title": "Lobbying Network",
+    "card_tags": [
+      "earth"
+    ],
+    "expansion": "underworld-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "1",
+    "card_title": "Local Heat Trapping",
+    "card_tags": [
+      "event"
+    ],
+    "expansion": null,
+    "card_vp": null
+  },
+  {
+    "card_cost": "4",
+    "card_title": "Local Shading",
+    "card_tags": [
+      "venus"
+    ],
+    "expansion": "venus-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "13",
+    "card_title": "Luna Archives",
+    "card_tags": [
+      "science",
+      "moon"
+    ],
+    "expansion": "moon-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "5",
+    "card_title": "Luna Conference",
+    "card_tags": [
+      "science",
+      "moon",
+      "event"
+    ],
+    "expansion": "moon-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "35",
+    "card_title": "Luna Ecumenopolis",
+    "card_tags": [
+      "city",
+      "city",
+      "moon"
+    ],
+    "expansion": "moon-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "4",
+    "card_title": "Luna Governor",
+    "card_tags": [
+      "earth",
+      "earth"
+    ],
+    "expansion": "colonies-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "21",
+    "card_title": "Luna Metropolis",
+    "card_tags": [
+      "city",
+      "space",
+      "earth"
+    ],
+    "expansion": "venus-icon",
+    "card_vp": "2"
+  },
+  {
+    "card_cost": "23",
+    "card_title": "Luna Mining Hub",
+    "card_tags": [
+      "building"
+    ],
+    "expansion": "moon-icon",
+    "card_vp": "2/"
+  },
+  {
+    "card_cost": "6",
+    "card_title": "Luna Political Institute",
+    "card_tags": [
+      "moon",
+      "earth"
+    ],
+    "expansion": "moon-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "4",
+    "card_title": "Luna Project Office",
+    "card_tags": [
+      "science"
+    ],
+    "expansion": "moon-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "11",
+    "card_title": "Luna Resort",
+    "card_tags": [
+      "moon"
+    ],
+    "expansion": "moon-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "32",
+    "card_title": "Luna Senate",
+    "card_tags": [
+      "moon",
+      "moon"
+    ],
+    "expansion": "moon-icon",
+    "card_vp": "1/"
+  },
+  {
+    "card_cost": "12",
+    "card_title": "Luna Staging Station",
+    "card_tags": [
+      "moon",
+      "building"
+    ],
+    "expansion": "moon-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "10",
+    "card_title": "Luna Trade Station",
+    "card_tags": [
+      "moon",
+      "moon",
+      "space"
+    ],
+    "expansion": "moon-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "24",
+    "card_title": "Luna Train Station",
+    "card_tags": [
+      "building"
+    ],
+    "expansion": "moon-icon",
+    "card_vp": "2/"
+  },
+  {
+    "card_cost": "13",
+    "card_title": "Lunar Beam",
+    "card_tags": [
+      "earth",
+      "power"
+    ],
+    "expansion": null,
+    "card_vp": null
+  },
+  {
+    "card_cost": "6",
+    "card_title": "Lunar Dust Processing Plant",
+    "card_tags": [
+      "building"
+    ],
+    "expansion": "moon-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "28",
+    "card_title": "Lunar Embassy",
+    "card_tags": [
+      "earth",
+      "mars",
+      "city",
+      "space"
+    ],
+    "expansion": "pathfinders-icon",
+    "card_vp": "2"
+  },
+  {
+    "card_cost": "19",
+    "card_title": "Lunar Exports",
+    "card_tags": [
+      "earth",
+      "space"
+    ],
+    "expansion": "colonies-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "28",
+    "card_title": "Lunar Industry Complex",
+    "card_tags": [
+      "power",
+      "building"
+    ],
+    "expansion": "moon-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "8",
+    "card_title": "Lunar Mine Urbanization",
+    "card_tags": [
+      "moon",
+      "building",
+      "event"
+    ],
+    "expansion": "moon-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "11",
+    "card_title": "Lunar Mining",
+    "card_tags": [
+      "earth"
+    ],
+    "expansion": "colonies-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "7",
+    "card_title": "Lunar Observation Post",
+    "card_tags": [
+      "science",
+      "science"
+    ],
+    "expansion": "moon-icon",
+    "card_vp": "1/3"
+  },
+  {
+    "card_cost": "9",
+    "card_title": "Lunar Security Stations",
+    "card_tags": [
+      "moon"
+    ],
+    "expansion": "moon-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "5",
+    "card_title": "Lunar Steel",
+    "card_tags": [
+      "moon"
+    ],
+    "expansion": "moon-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "8",
+    "card_title": "Lunar Trade Fleet",
+    "card_tags": [
+      "moon",
+      "space"
+    ],
+    "expansion": "moon-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "12",
+    "card_title": "Luxury Estate",
+    "card_tags": [
+      "earth",
+      "mars",
+      "building"
+    ],
+    "expansion": "pathfinders-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "8",
+    "card_title": "Luxury Foods",
+    "card_tags": [],
+    "expansion": "venus-icon",
+    "card_vp": "2"
+  },
+  {
+    "card_cost": "5",
+    "card_title": "Magnetic Field Dome",
+    "card_tags": [
+      "building"
+    ],
+    "expansion": null,
+    "card_vp": null
+  },
+  {
+    "card_cost": "20",
+    "card_title": "Magnetic Field Generators",
+    "card_tags": [
+      "building"
+    ],
+    "expansion": null,
+    "card_vp": null
+  },
+  {
+    "card_cost": "22",
+    "card_title": "Magnetic Field Generators",
+    "card_tags": [
+      "building"
+    ],
+    "expansion": "ares-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "22",
+    "card_title": "Magnetic Field Generators",
+    "card_tags": [
+      "building"
+    ],
+    "expansion": "promo-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "24",
+    "card_title": "Magnetic Shield",
+    "card_tags": [
+      "space"
+    ],
+    "expansion": "promo-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "26",
+    "card_title": "Man-made Volcano",
+    "card_tags": [
+      "power"
+    ],
+    "expansion": "underworld-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "12",
+    "card_title": "Mangrove",
+    "card_tags": [
+      "plant"
+    ],
+    "expansion": null,
+    "card_vp": "1"
+  },
+  {
+    "card_cost": "19",
+    "card_title": "Mare Imbrium Mine",
+    "card_tags": [
+      "moon",
+      "building"
+    ],
+    "expansion": "moon-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "14",
+    "card_title": "Mare Nectaris Mine",
+    "card_tags": [
+      "moon",
+      "building"
+    ],
+    "expansion": "moon-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "17",
+    "card_title": "Mare Nubium Mine",
+    "card_tags": [
+      "moon",
+      "building"
+    ],
+    "expansion": "moon-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "21",
+    "card_title": "Mare Serenitatis Mine",
+    "card_tags": [
+      "moon",
+      "building"
+    ],
+    "expansion": "moon-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "1",
+    "card_title": "Market Manipulation",
+    "card_tags": [
+      "earth",
+      "event"
+    ],
+    "expansion": "colonies-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "5",
+    "card_title": "Marketing Experts",
+    "card_tags": [
+      "earth"
+    ],
+    "expansion": "ares-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "13",
+    "card_title": "Mars Nomads",
+    "card_tags": [],
+    "expansion": "promo-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "8",
+    "card_title": "Mars University",
+    "card_tags": [
+      "science",
+      "building"
+    ],
+    "expansion": "corpera-icon",
+    "card_vp": "1"
+  },
+  {
+    "card_cost": "11",
+    "card_title": "Martian Culture",
+    "card_tags": [
+      "mars",
+      "mars"
+    ],
+    "expansion": "pathfinders-icon",
+    "card_vp": "1/2"
+  },
+  {
+    "card_cost": "15",
+    "card_title": "Martian Dust Processing Plant",
+    "card_tags": [
+      "mars",
+      "building"
+    ],
+    "expansion": "pathfinders-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "11",
+    "card_title": "Martian Embassy",
+    "card_tags": [
+      "moon",
+      "mars"
+    ],
+    "expansion": "moon-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "5",
+    "card_title": "Martian Express",
+    "card_tags": [],
+    "expansion": "underworld-icon",
+    "card_vp": "1"
+  },
+  {
+    "card_cost": "6",
+    "card_title": "Martian Lumber Corp",
+    "card_tags": [
+      "building",
+      "plant"
+    ],
+    "expansion": "promo-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "7",
+    "card_title": "Martian Media Center",
+    "card_tags": [
+      "building"
+    ],
+    "expansion": "turmoil-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "10",
+    "card_title": "Martian Monuments",
+    "card_tags": [
+      "mars",
+      "building"
+    ],
+    "expansion": "pathfinders-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "13",
+    "card_title": "Martian Nature Wonders",
+    "card_tags": [
+      "mars"
+    ],
+    "expansion": "pathfinders-icon",
+    "card_vp": "2"
+  },
+  {
+    "card_cost": "13",
+    "card_title": "Martian Rails",
+    "card_tags": [
+      "building"
+    ],
+    "expansion": null,
+    "card_vp": null
+  },
+  {
+    "card_cost": "12",
+    "card_title": "Martian Repository",
+    "card_tags": [
+      "mars",
+      "mars",
+      "building"
+    ],
+    "expansion": "pathfinders-icon",
+    "card_vp": "1/3"
+  },
+  {
+    "card_cost": "9",
+    "card_title": "Martian Survey",
+    "card_tags": [
+      "science",
+      "event"
+    ],
+    "expansion": "prelude-icon",
+    "card_vp": "1"
+  },
+  {
+    "card_cost": "12",
+    "card_title": "Martian Zoo",
+    "card_tags": [
+      "animal",
+      "building"
+    ],
+    "expansion": "colonies-icon",
+    "card_vp": "1"
+  },
+  {
+    "card_cost": "8",
+    "card_title": "Mass Converter",
+    "card_tags": [
+      "science",
+      "power"
+    ],
+    "expansion": "corpera-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "18",
+    "card_title": "Maxwell Base",
+    "card_tags": [
+      "city",
+      "venus"
+    ],
+    "expansion": "venus-icon",
+    "card_vp": "3"
+  },
+  {
+    "card_cost": "5",
+    "card_title": "Meat Industry",
+    "card_tags": [
+      "building"
+    ],
+    "expansion": "promo-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "8",
+    "card_title": "Media Archives",
+    "card_tags": [
+      "earth"
+    ],
+    "expansion": "corpera-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "6",
+    "card_title": "Media Frenzy",
+    "card_tags": [
+      "earth",
+      "event"
+    ],
+    "expansion": "underworld-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "6",
+    "card_title": "Media Group",
+    "card_tags": [
+      "earth"
+    ],
+    "expansion": "corpera-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "13",
+    "card_title": "Medical Lab",
+    "card_tags": [
+      "science",
+      "building"
+    ],
+    "expansion": "corpera-icon",
+    "card_vp": "1"
+  },
+  {
+    "card_cost": "4",
+    "card_title": "Meltworks",
+    "card_tags": [
+      "building"
+    ],
+    "expansion": "promo-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "1",
+    "card_title": "Mercenary Squad",
+    "card_tags": [
+      "crime",
+      "event"
+    ],
+    "expansion": "underworld-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "3",
+    "card_title": "Mercurian Alloys",
+    "card_tags": [
+      "space"
+    ],
+    "expansion": "promo-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "13",
+    "card_title": "Metallic Asteroid",
+    "card_tags": [
+      "space",
+      "event"
+    ],
+    "expansion": "ares-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "28",
+    "card_title": "Methane From Titan",
+    "card_tags": [
+      "jovian",
+      "space"
+    ],
+    "expansion": null,
+    "card_vp": "2"
+  },
+  {
+    "card_cost": "8",
+    "card_title": "Micro-Geodesics",
+    "card_tags": [
+      "microbe",
+      "plant"
+    ],
+    "expansion": "underworld-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "3",
+    "card_title": "Micro-Mills",
+    "card_tags": [],
+    "expansion": null,
+    "card_vp": null
+  },
+  {
+    "card_cost": "6",
+    "card_title": "Microbiology Patents",
+    "card_tags": [
+      "mars",
+      "microbe"
+    ],
+    "expansion": "pathfinders-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "5",
+    "card_title": "Microgravimetry",
+    "card_tags": [
+      "power",
+      "science"
+    ],
+    "expansion": "underworld-icon",
+    "card_vp": "1"
+  },
+  {
+    "card_cost": "11",
+    "card_title": "Microgravity Nutrition",
+    "card_tags": [
+      "microbe",
+      "plant"
+    ],
+    "expansion": "prelude2-icon",
+    "card_vp": "1"
+  },
+  {
+    "card_cost": "8",
+    "card_title": "Microprobing Technology",
+    "card_tags": [
+      "science"
+    ],
+    "expansion": "underworld-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "10",
+    "card_title": "Microsingularity Plant",
+    "card_tags": [
+      "power"
+    ],
+    "expansion": "moon-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "4",
+    "card_title": "Mine",
+    "card_tags": [
+      "building"
+    ],
+    "expansion": "corpera-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "5",
+    "card_title": "Mineral Deposit",
+    "card_tags": [
+      "event"
+    ],
+    "expansion": "corpera-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "4",
+    "card_title": "Mining Area",
+    "card_tags": [
+      "building"
+    ],
+    "expansion": "corpera-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "4",
+    "card_title": "Mining Area",
+    "card_tags": [
+      "building"
+    ],
+    "expansion": "ares-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "20",
+    "card_title": "Mining Colony",
+    "card_tags": [
+      "space"
+    ],
+    "expansion": "colonies-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "12",
+    "card_title": "Mining Expedition",
+    "card_tags": [
+      "event"
+    ],
+    "expansion": null,
+    "card_vp": null
+  },
+  {
+    "card_cost": "5",
+    "card_title": "Mining Market Insider",
+    "card_tags": [
+      "earth"
+    ],
+    "expansion": "underworld-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "5",
+    "card_title": "Mining Quota",
+    "card_tags": [
+      "building"
+    ],
+    "expansion": "venus-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "9",
+    "card_title": "Mining Rights",
+    "card_tags": [
+      "building"
+    ],
+    "expansion": null,
+    "card_vp": null
+  },
+  {
+    "card_cost": "9",
+    "card_title": "Mining Rights",
+    "card_tags": [
+      "building"
+    ],
+    "expansion": "ares-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "12",
+    "card_title": "Mining Robots Manuf. Center",
+    "card_tags": [
+      "science",
+      "building"
+    ],
+    "expansion": "moon-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "5",
+    "card_title": "Minority Refuge",
+    "card_tags": [
+      "space"
+    ],
+    "expansion": "colonies-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "12",
+    "card_title": "Miranda Resort",
+    "card_tags": [
+      "jovian",
+      "space"
+    ],
+    "expansion": "corpera-icon",
+    "card_vp": "1"
+  },
+  {
+    "card_cost": "20",
+    "card_title": "Mohole Area",
+    "card_tags": [
+      "building"
+    ],
+    "expansion": null,
+    "card_vp": null
+  },
+  {
+    "card_cost": "20",
+    "card_title": "Mohole Area",
+    "card_tags": [
+      "building"
+    ],
+    "expansion": "ares-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "31",
+    "card_title": "Mohole Lake",
+    "card_tags": [
+      "building"
+    ],
+    "expansion": "promo-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "11",
+    "card_title": "Molecular Printing",
+    "card_tags": [
+      "science"
+    ],
+    "expansion": "colonies-icon",
+    "card_vp": "1"
+  },
+  {
+    "card_cost": "23",
+    "card_title": "Momentum Virium Habitat",
+    "card_tags": [
+      "city",
+      "space"
+    ],
+    "expansion": "moon-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "8",
+    "card_title": "Monopoly",
+    "card_tags": [
+      "crime"
+    ],
+    "expansion": "underworld-icon",
+    "card_vp": "-2"
+  },
+  {
+    "card_cost": "18",
+    "card_title": "Moon Tether",
+    "card_tags": [
+      "moon",
+      "space"
+    ],
+    "expansion": "moon-icon",
+    "card_vp": "1"
+  },
+  {
+    "card_cost": "8",
+    "card_title": "Mooncrate Block Factory",
+    "card_tags": [
+      "building"
+    ],
+    "expansion": "moon-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "13",
+    "card_title": "Mooncrate Convoys To Mars",
+    "card_tags": [
+      "event"
+    ],
+    "expansion": "moon-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "4",
+    "card_title": "Moss",
+    "card_tags": [
+      "plant"
+    ],
+    "expansion": null,
+    "card_vp": null
+  },
+  {
+    "card_cost": "20",
+    "card_title": "Museum of Early Colonisation",
+    "card_tags": [
+      "building",
+      "mars"
+    ],
+    "expansion": "pathfinders-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "18",
+    "card_title": "Nanofoundry",
+    "card_tags": [
+      "power",
+      "science"
+    ],
+    "expansion": "underworld-icon",
+    "card_vp": "2"
+  },
+  {
+    "card_cost": "5",
+    "card_title": "Narrative Spin",
+    "card_tags": [
+      "crime",
+      "event"
+    ],
+    "expansion": "underworld-icon",
+    "card_vp": "-1"
+  },
+  {
+    "card_cost": "9",
+    "card_title": "Natural Preserve",
+    "card_tags": [
+      "science",
+      "building"
+    ],
+    "expansion": null,
+    "card_vp": "1"
+  },
+  {
+    "card_cost": "9",
+    "card_title": "Natural Preserve",
+    "card_tags": [
+      "science",
+      "building"
+    ],
+    "expansion": "ares-icon",
+    "card_vp": "1"
+  },
+  {
+    "card_cost": "14",
+    "card_title": "Neptunian Power Consultants",
+    "card_tags": [
+      "power"
+    ],
+    "expansion": "promo-icon",
+    "card_vp": "1/"
+  },
+  {
+    "card_cost": "7",
+    "card_title": "Neutralizer Factory",
+    "card_tags": [
+      "venus"
+    ],
+    "expansion": "venus-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "14",
+    "card_title": "Neutrinograph",
+    "card_tags": [
+      "science"
+    ],
+    "expansion": "underworld-icon",
+    "card_vp": "2"
+  },
+  {
+    "card_cost": "6",
+    "card_title": "New Colony Planning Initiatives",
+    "card_tags": [
+      "moon"
+    ],
+    "expansion": "moon-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "20",
+    "card_title": "New Holland",
+    "card_tags": [
+      "city",
+      "building"
+    ],
+    "expansion": "promo-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "21",
+    "card_title": "New Venice",
+    "card_tags": [
+      "mars",
+      "power",
+      "building",
+      "city"
+    ],
+    "expansion": "pathfinders-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "10",
+    "card_title": "Nightclubs",
+    "card_tags": [
+      "building",
+      "crime"
+    ],
+    "expansion": "underworld-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "11",
+    "card_title": "Nitrite Reducing Bacteria",
+    "card_tags": [
+      "microbe"
+    ],
+    "expansion": null,
+    "card_vp": null
+  },
+  {
+    "card_cost": "25",
+    "card_title": "Nitrogen from Titan",
+    "card_tags": [
+      "jovian",
+      "space"
+    ],
+    "expansion": "colonies-icon",
+    "card_vp": "1"
+  },
+  {
+    "card_cost": "31",
+    "card_title": "Nitrogen-Rich Asteroid",
+    "card_tags": [
+      "space",
+      "event"
+    ],
+    "expansion": null,
+    "card_vp": null
+  },
+  {
+    "card_cost": "8",
+    "card_title": "Nitrophilic Moss",
+    "card_tags": [
+      "plant"
+    ],
+    "expansion": null,
+    "card_vp": null
+  },
+  {
+    "card_cost": "8",
+    "card_title": "Nobel Labs",
+    "card_tags": [
+      "science"
+    ],
+    "expansion": "pathfinders-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "18",
+    "card_title": "Noctis City",
+    "card_tags": [
+      "city",
+      "building"
+    ],
+    "expansion": null,
+    "card_vp": null
+  },
+  {
+    "card_cost": "10",
+    "card_title": "Noctis Farming",
+    "card_tags": [
+      "plant",
+      "building"
+    ],
+    "expansion": null,
+    "card_vp": "1"
+  },
+  {
+    "card_cost": "10",
+    "card_title": "Nuclear Power",
+    "card_tags": [
+      "power",
+      "building"
+    ],
+    "expansion": null,
+    "card_vp": null
+  },
+  {
+    "card_cost": "10",
+    "card_title": "Nuclear Zone",
+    "card_tags": [
+      "earth"
+    ],
+    "expansion": null,
+    "card_vp": "-2"
+  },
+  {
+    "card_cost": "11",
+    "card_title": "Nuclear Zone",
+    "card_tags": [
+      "earth"
+    ],
+    "expansion": "ares-icon",
+    "card_vp": "-2"
+  },
+  {
+    "card_cost": "18",
+    "card_title": "Ocean City",
+    "card_tags": [
+      "city",
+      "building"
+    ],
+    "expansion": "ares-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "15",
+    "card_title": "Ocean Farm",
+    "card_tags": [
+      "plant",
+      "building"
+    ],
+    "expansion": "ares-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "9",
+    "card_title": "Ocean Sanctuary",
+    "card_tags": [
+      "animal"
+    ],
+    "expansion": "ares-icon",
+    "card_vp": "1/"
+  },
+  {
+    "card_cost": "35",
+    "card_title": "Off-World City Living",
+    "card_tags": [
+      "city",
+      "space"
+    ],
+    "expansion": "moon-icon",
+    "card_vp": "1/3"
+  },
+  {
+    "card_cost": "8",
+    "card_title": "Off-World Tax Haven",
+    "card_tags": [
+      "space",
+      "crime"
+    ],
+    "expansion": "underworld-icon",
+    "card_vp": "-1"
+  },
+  {
+    "card_cost": "11",
+    "card_title": "Old World Mafia",
+    "card_tags": [
+      "earth",
+      "crime"
+    ],
+    "expansion": "underworld-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "10",
+    "card_title": "Olympus Conference",
+    "card_tags": [
+      "science",
+      "earth",
+      "building"
+    ],
+    "expansion": "corpera-icon",
+    "card_vp": "1"
+  },
+  {
+    "card_cost": "11",
+    "card_title": "Omnicourt",
+    "card_tags": [
+      "building"
+    ],
+    "expansion": "venus-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "23",
+    "card_title": "Open City",
+    "card_tags": [
+      "city",
+      "building"
+    ],
+    "expansion": null,
+    "card_vp": "1"
+  },
+  {
+    "card_cost": "7",
+    "card_title": "Optimal Aerobraking",
+    "card_tags": [
+      "space"
+    ],
+    "expansion": null,
+    "card_vp": null
+  },
+  {
+    "card_cost": "14",
+    "card_title": "Orbital Cleanup",
+    "card_tags": [
+      "earth",
+      "space"
+    ],
+    "expansion": "promo-icon",
+    "card_vp": "2"
+  },
+  {
+    "card_cost": "18",
+    "card_title": "Orbital Laboratories",
+    "card_tags": [
+      "science",
+      "plant",
+      "space"
+    ],
+    "expansion": "pathfinders-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "15",
+    "card_title": "Orbital Laser Drill",
+    "card_tags": [
+      "science",
+      "space"
+    ],
+    "expansion": "underworld-icon",
+    "card_vp": "1"
+  },
+  {
+    "card_cost": "19",
+    "card_title": "Orbital Power Grid",
+    "card_tags": [
+      "power",
+      "space"
+    ],
+    "expansion": "moon-icon",
+    "card_vp": "1"
+  },
+  {
+    "card_cost": "26",
+    "card_title": "Orbital Reflectors",
+    "card_tags": [
+      "venus",
+      "space"
+    ],
+    "expansion": "venus-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "13",
+    "card_title": "Ore Processor",
+    "card_tags": [
+      "building"
+    ],
+    "expansion": null,
+    "card_vp": null
+  },
+  {
+    "card_cost": "20",
+    "card_title": "Oumuamua Type Object Survey",
+    "card_tags": [
+      "space",
+      "science"
+    ],
+    "expansion": "pathfinders-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "8",
+    "card_title": "Outdoor Sports",
+    "card_tags": [],
+    "expansion": "promo-icon",
+    "card_vp": "1"
+  },
+  {
+    "card_cost": "14",
+    "card_title": "Ozone Generators",
+    "card_tags": [
+      "mars",
+      "space"
+    ],
+    "expansion": "pathfinders-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "8",
+    "card_title": "Parliament Hall",
+    "card_tags": [
+      "building"
+    ],
+    "expansion": "turmoil-icon",
+    "card_vp": "1"
+  },
+  {
+    "card_cost": "7",
+    "card_title": "Patent Manipulation",
+    "card_tags": [
+      "crime",
+      "event"
+    ],
+    "expansion": "underworld-icon",
+    "card_vp": "-2"
+  },
+  {
+    "card_cost": "7",
+    "card_title": "Penguins",
+    "card_tags": [
+      "animal"
+    ],
+    "expansion": "promo-icon",
+    "card_vp": "1/"
+  },
+  {
+    "card_cost": "8",
+    "card_title": "Permafrost Extraction",
+    "card_tags": [
+      "event"
+    ],
+    "expansion": null,
+    "card_vp": null
+  },
+  {
+    "card_cost": "7",
+    "card_title": "Peroxide Power",
+    "card_tags": [
+      "power",
+      "building"
+    ],
+    "expansion": null,
+    "card_vp": null
+  },
+  {
+    "card_cost": "12",
+    "card_title": "Personal Spacecruiser",
+    "card_tags": [
+      "crime",
+      "space"
+    ],
+    "expansion": "underworld-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "10",
+    "card_title": "Pets",
+    "card_tags": [
+      "earth",
+      "animal"
+    ],
+    "expansion": null,
+    "card_vp": "1/2"
+  },
+  {
+    "card_cost": "25",
+    "card_title": "Phobos Space Haven",
+    "card_tags": [
+      "space",
+      "city"
+    ],
+    "expansion": null,
+    "card_vp": "3"
+  },
+  {
+    "card_cost": "12",
+    "card_title": "Physics Complex",
+    "card_tags": [
+      "science",
+      "building"
+    ],
+    "expansion": "corpera-icon",
+    "card_vp": "2/"
+  },
+  {
+    "card_cost": "13",
+    "card_title": "Pioneer Settlement",
+    "card_tags": [
+      "space"
+    ],
+    "expansion": "colonies-icon",
+    "card_vp": "2"
+  },
+  {
+    "card_cost": "28",
+    "card_title": "Planetary Rights Buyout",
+    "card_tags": [
+      "crime",
+      "crime",
+      "event"
+    ],
+    "expansion": "underworld-icon",
+    "card_vp": "-3"
+  },
+  {
+    "card_cost": "7",
+    "card_title": "Plant Tax",
+    "card_tags": [
+      "event"
+    ],
+    "expansion": "underworld-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "15",
+    "card_title": "Plantation",
+    "card_tags": [
+      "plant"
+    ],
+    "expansion": null,
+    "card_vp": null
+  },
+  {
+    "card_cost": "4",
+    "card_title": "Political Alliance",
+    "card_tags": [
+      "event"
+    ],
+    "expansion": "turmoil-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "19",
+    "card_title": "Pollinators",
+    "card_tags": [
+      "plant",
+      "animal"
+    ],
+    "expansion": "pathfinders-icon",
+    "card_vp": "1/"
+  },
+  {
+    "card_cost": "2",
+    "card_title": "Potatoes",
+    "card_tags": [
+      "plant"
+    ],
+    "expansion": "promo-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "18",
+    "card_title": "Power Grid",
+    "card_tags": [
+      "power"
+    ],
+    "expansion": null,
+    "card_vp": null
+  },
+  {
+    "card_cost": "4",
+    "card_title": "Power Infrastructure",
+    "card_tags": [
+      "power",
+      "building"
+    ],
+    "expansion": "corpera-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "4",
+    "card_title": "Power Plant",
+    "card_tags": [
+      "power",
+      "building"
+    ],
+    "expansion": null,
+    "card_vp": null
+  },
+  {
+    "card_cost": "13",
+    "card_title": "Power Plant",
+    "card_tags": [
+      "mars",
+      "power",
+      "building"
+    ],
+    "expansion": "pathfinders-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "5",
+    "card_title": "Power Supply Consortium",
+    "card_tags": [
+      "power"
+    ],
+    "expansion": "corpera-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "7",
+    "card_title": "PR Office",
+    "card_tags": [
+      "earth"
+    ],
+    "expansion": "turmoil-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "14",
+    "card_title": "Predators",
+    "card_tags": [
+      "animal"
+    ],
+    "expansion": null,
+    "card_vp": "1/"
+  },
+  {
+    "card_cost": "8",
+    "card_title": "Prefabrication of Human Habitats",
+    "card_tags": [
+      "building",
+      "city"
+    ],
+    "expansion": "pathfinders-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "13",
+    "card_title": "Preliminary Darkside",
+    "card_tags": [
+      "moon",
+      "event"
+    ],
+    "expansion": "moon-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "1",
+    "card_title": "Price Wars",
+    "card_tags": [
+      "event"
+    ],
+    "expansion": "underworld-icon",
+    "card_vp": "-1"
+  },
+  {
+    "card_cost": "22",
+    "card_title": "Pride of the Earth Arkship",
+    "card_tags": [
+      "science",
+      "science",
+      "space"
+    ],
+    "expansion": "moon-icon",
+    "card_vp": "1/"
+  },
+  {
+    "card_cost": "4",
+    "card_title": "Private Investigator",
+    "card_tags": [
+      "event"
+    ],
+    "expansion": "underworld-icon",
+    "card_vp": "-1"
+  },
+  {
+    "card_cost": "14",
+    "card_title": "Private Military Contractor",
+    "card_tags": [
+      "jovian",
+      "space"
+    ],
+    "expansion": "underworld-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "9",
+    "card_title": "Private Resorts",
+    "card_tags": [
+      "building"
+    ],
+    "expansion": "underworld-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "8",
+    "card_title": "Private Security",
+    "card_tags": [
+      "earth"
+    ],
+    "expansion": "pathfinders-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "8",
+    "card_title": "Processor Factory",
+    "card_tags": [
+      "moon",
+      "building"
+    ],
+    "expansion": "moon-icon",
+    "card_vp": "1/3"
+  },
+  {
+    "card_cost": "0",
+    "card_title": "Productive Outpost",
+    "card_tags": [],
+    "expansion": "colonies-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "0",
+    "card_title": "Project Inspection",
+    "card_tags": [
+      "event"
+    ],
+    "expansion": "promo-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "2",
+    "card_title": "Protected Growth",
+    "card_tags": [
+      "plant",
+      "event"
+    ],
+    "expansion": "promo-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "5",
+    "card_title": "Protected Habitats",
+    "card_tags": [],
+    "expansion": "corpera-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "23",
+    "card_title": "Protected Valley",
+    "card_tags": [
+      "plant",
+      "building"
+    ],
+    "expansion": null,
+    "card_vp": null
+  },
+  {
+    "card_cost": "2",
+    "card_title": "Psychrophiles",
+    "card_tags": [
+      "microbe"
+    ],
+    "expansion": "prelude-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "6",
+    "card_title": "Public Baths",
+    "card_tags": [
+      "building"
+    ],
+    "expansion": "promo-icon",
+    "card_vp": "1"
+  },
+  {
+    "card_cost": "8",
+    "card_title": "Public Celebrations",
+    "card_tags": [
+      "event"
+    ],
+    "expansion": "turmoil-icon",
+    "card_vp": "2"
+  },
+  {
+    "card_cost": "7",
+    "card_title": "Public Plans",
+    "card_tags": [
+      "event"
+    ],
+    "expansion": "promo-icon",
+    "card_vp": "1"
+  },
+  {
+    "card_cost": "18",
+    "card_title": "Public Spaceline",
+    "card_tags": [
+      "asterisk"
+    ],
+    "expansion": "underworld-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "6",
+    "card_title": "Public Sponsored Grant",
+    "card_tags": [
+      "event"
+    ],
+    "expansion": "pathfinders-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "8",
+    "card_title": "Quantum Communications",
+    "card_tags": [],
+    "expansion": "colonies-icon",
+    "card_vp": "1"
+  },
+  {
+    "card_cost": "13",
+    "card_title": "Quantum Extractor",
+    "card_tags": [
+      "science",
+      "power"
+    ],
+    "expansion": "corpera-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "5",
+    "card_title": "Racketeering",
+    "card_tags": [
+      "crime"
+    ],
+    "expansion": "underworld-icon",
+    "card_vp": "-1"
+  },
+  {
+    "card_cost": "8",
+    "card_title": "Rad-Chem Factory",
+    "card_tags": [
+      "building"
+    ],
+    "expansion": null,
+    "card_vp": null
+  },
+  {
+    "card_cost": "6",
+    "card_title": "Rad-Suits",
+    "card_tags": [],
+    "expansion": "corpera-icon",
+    "card_vp": "1"
+  },
+  {
+    "card_cost": "5",
+    "card_title": "Rare-Earth Elements",
+    "card_tags": [
+      "earth",
+      "mars"
+    ],
+    "expansion": "pathfinders-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "1",
+    "card_title": "Reckless Detonation",
+    "card_tags": [
+      "crime",
+      "event"
+    ],
+    "expansion": "underworld-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "2",
+    "card_title": "Recruitment",
+    "card_tags": [
+      "event"
+    ],
+    "expansion": "turmoil-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "0",
+    "card_title": "Red Appeasement",
+    "card_tags": [
+      "event"
+    ],
+    "expansion": "prelude2-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "21",
+    "card_title": "Red City",
+    "card_tags": [
+      "city",
+      "building"
+    ],
+    "expansion": "pathfinders-icon",
+    "card_vp": "?"
+  },
+  {
+    "card_cost": "2",
+    "card_title": "Red Ships",
+    "card_tags": [],
+    "expansion": "promo-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "17",
+    "card_title": "Red Spot Observatory",
+    "card_tags": [
+      "jovian",
+      "science"
+    ],
+    "expansion": "colonies-icon",
+    "card_vp": "2"
+  },
+  {
+    "card_cost": "3",
+    "card_title": "Red Tourism Wave",
+    "card_tags": [
+      "earth",
+      "event"
+    ],
+    "expansion": "turmoil-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "10",
+    "card_title": "Refugee Camps",
+    "card_tags": [
+      "earth"
+    ],
+    "expansion": "colonies-icon",
+    "card_vp": "1/"
+  },
+  {
+    "card_cost": "10",
+    "card_title": "Rego Plastics",
+    "card_tags": [
+      "building"
+    ],
+    "expansion": "promo-icon",
+    "card_vp": "1"
+  },
+  {
+    "card_cost": "13",
+    "card_title": "Regolith Eaters",
+    "card_tags": [
+      "science",
+      "microbe"
+    ],
+    "expansion": null,
+    "card_vp": null
+  },
+  {
+    "card_cost": "14",
+    "card_title": "Release of Inert Gases",
+    "card_tags": [
+      "event"
+    ],
+    "expansion": null,
+    "card_vp": null
+  },
+  {
+    "card_cost": "11",
+    "card_title": "Research",
+    "card_tags": [
+      "science",
+      "science"
+    ],
+    "expansion": "corpera-icon",
+    "card_vp": "1"
+  },
+  {
+    "card_cost": "14",
+    "card_title": "Research & Development Hub",
+    "card_tags": [
+      "science",
+      "building"
+    ],
+    "expansion": "underworld-icon",
+    "card_vp": "1/3"
+  },
+  {
+    "card_cost": "20",
+    "card_title": "Research Colony",
+    "card_tags": [
+      "space",
+      "science"
+    ],
+    "expansion": "colonies-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "4",
+    "card_title": "Research Coordination",
+    "card_tags": [
+      "wild"
+    ],
+    "expansion": "prelude-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "18",
+    "card_title": "Research Outpost",
+    "card_tags": [
+      "science",
+      "city",
+      "building"
+    ],
+    "expansion": null,
+    "card_vp": null
+  },
+  {
+    "card_cost": "11",
+    "card_title": "Restricted Area",
+    "card_tags": [
+      "science"
+    ],
+    "expansion": "corpera-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "11",
+    "card_title": "Restricted Area",
+    "card_tags": [
+      "science"
+    ],
+    "expansion": "ares-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "4",
+    "card_title": "Return to Abandoned Technology",
+    "card_tags": [
+      "mars",
+      "event"
+    ],
+    "expansion": "pathfinders-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "3",
+    "card_title": "Revolting Colonists",
+    "card_tags": [
+      "moon",
+      "event"
+    ],
+    "expansion": "moon-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "8",
+    "card_title": "Rey ... Skywalker?! (IX)",
+    "card_tags": [
+      "building"
+    ],
+    "expansion": "starwars-icon",
+    "card_vp": "-2"
+  },
+  {
+    "card_cost": "12",
+    "card_title": "Rich Deposits",
+    "card_tags": [],
+    "expansion": "pathfinders-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "4",
+    "card_title": "Rim Freighters",
+    "card_tags": [
+      "space"
+    ],
+    "expansion": "colonies-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "10",
+    "card_title": "Road Piracy",
+    "card_tags": [
+      "moon",
+      "event"
+    ],
+    "expansion": "moon-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "8",
+    "card_title": "Robot Moles",
+    "card_tags": [
+      "building"
+    ],
+    "expansion": "underworld-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "9",
+    "card_title": "Robot Pollinators",
+    "card_tags": [],
+    "expansion": "promo-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "9",
+    "card_title": "Robotic Workforce",
+    "card_tags": [
+      "science"
+    ],
+    "expansion": "corpera-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "6",
+    "card_title": "Rotator Impacts",
+    "card_tags": [
+      "space"
+    ],
+    "expansion": "venus-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "8",
+    "card_title": "Rover Construction",
+    "card_tags": [
+      "building"
+    ],
+    "expansion": null,
+    "card_vp": "1"
+  },
+  {
+    "card_cost": "16",
+    "card_title": "Rover Drivers Union",
+    "card_tags": [
+      "moon"
+    ],
+    "expansion": "moon-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "7",
+    "card_title": "Rust Eating Bacteria",
+    "card_tags": [
+      "microbe"
+    ],
+    "expansion": "moon-icon",
+    "card_vp": "1/3"
+  },
+  {
+    "card_cost": "1",
+    "card_title": "Sabotage",
+    "card_tags": [
+      "event"
+    ],
+    "expansion": "corpera-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "10",
+    "card_title": "Satellites",
+    "card_tags": [
+      "space"
+    ],
+    "expansion": "corpera-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "13",
+    "card_title": "Saturn Surfing",
+    "card_tags": [
+      "jovian",
+      "earth"
+    ],
+    "expansion": "promo-icon",
+    "card_vp": "1"
+  },
+  {
+    "card_cost": "5",
+    "card_title": "Scapegoat",
+    "card_tags": [
+      "crime",
+      "event"
+    ],
+    "expansion": "underworld-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "3",
+    "card_title": "Search For Life",
+    "card_tags": [
+      "science"
+    ],
+    "expansion": null,
+    "card_vp": "*:3"
+  },
+  {
+    "card_cost": "6",
+    "card_title": "Search for Life Underground",
+    "card_tags": [
+      "science"
+    ],
+    "expansion": "underworld-icon",
+    "card_vp": "*:3"
+  },
+  {
+    "card_cost": "21",
+    "card_title": "Secret Labs",
+    "card_tags": [
+      "jovian",
+      "building",
+      "space"
+    ],
+    "expansion": "pathfinders-icon",
+    "card_vp": "1"
+  },
+  {
+    "card_cost": "12",
+    "card_title": "Security Fleet",
+    "card_tags": [
+      "space"
+    ],
+    "expansion": "corpera-icon",
+    "card_vp": "1/"
+  },
+  {
+    "card_cost": "7",
+    "card_title": "Self-replicating Robots",
+    "card_tags": [],
+    "expansion": "promo-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "9",
+    "card_title": "Server Sabotage",
+    "card_tags": [
+      "crime",
+      "event"
+    ],
+    "expansion": "underworld-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "7",
+    "card_title": "SF Memorial",
+    "card_tags": [
+      "building"
+    ],
+    "expansion": "prelude-icon",
+    "card_vp": "1"
+  },
+  {
+    "card_cost": "10",
+    "card_title": "Shuttles",
+    "card_tags": [
+      "space"
+    ],
+    "expansion": null,
+    "card_vp": "1"
+  },
+  {
+    "card_cost": "15",
+    "card_title": "Sinus Irdium Road Network",
+    "card_tags": [
+      "moon"
+    ],
+    "expansion": "moon-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "7",
+    "card_title": "Sister Planet Support",
+    "card_tags": [
+      "venus",
+      "earth"
+    ],
+    "expansion": "venus-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "18",
+    "card_title": "Sky Docks",
+    "card_tags": [
+      "space",
+      "earth"
+    ],
+    "expansion": "colonies-icon",
+    "card_vp": "2"
+  },
+  {
+    "card_cost": "6",
+    "card_title": "Small Animals",
+    "card_tags": [
+      "animal"
+    ],
+    "expansion": null,
+    "card_vp": "1/2"
+  },
+  {
+    "card_cost": "10",
+    "card_title": "Small Asteroid",
+    "card_tags": [
+      "space",
+      "event"
+    ],
+    "expansion": "promo-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "32",
+    "card_title": "Small Comet",
+    "card_tags": [
+      "mars",
+      "space",
+      "event"
+    ],
+    "expansion": "pathfinders-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "9",
+    "card_title": "Small Duty Rovers",
+    "card_tags": [
+      "moon",
+      "space"
+    ],
+    "expansion": "moon-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "10",
+    "card_title": "Small Open Pit Mine",
+    "card_tags": [
+      "building"
+    ],
+    "expansion": "pathfinders-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "12",
+    "card_title": "Snow Algae",
+    "card_tags": [
+      "plant"
+    ],
+    "expansion": "promo-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "18",
+    "card_title": "Social Events",
+    "card_tags": [
+      "earth",
+      "mars",
+      "event"
+    ],
+    "expansion": "pathfinders-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "10",
+    "card_title": "Soil Detoxification",
+    "card_tags": [
+      "plant",
+      "science"
+    ],
+    "expansion": "pathfinders-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "6",
+    "card_title": "Soil Enrichment",
+    "card_tags": [
+      "microbe",
+      "plant",
+      "event"
+    ],
+    "expansion": "promo-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "3",
+    "card_title": "Soil Export",
+    "card_tags": [
+      "venus",
+      "space"
+    ],
+    "expansion": "underworld-icon",
+    "card_vp": "-1"
+  },
+  {
+    "card_cost": "9",
+    "card_title": "Soil Factory",
+    "card_tags": [
+      "building"
+    ],
+    "expansion": null,
+    "card_vp": "1"
+  },
+  {
+    "card_cost": "13",
+    "card_title": "Soil Studies",
+    "card_tags": [
+      "microbe",
+      "plant",
+      "event"
+    ],
+    "expansion": "prelude2-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "12",
+    "card_title": "Solar Farm",
+    "card_tags": [
+      "power",
+      "building"
+    ],
+    "expansion": "ares-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "20",
+    "card_title": "Solar Logistics",
+    "card_tags": [
+      "earth",
+      "space"
+    ],
+    "expansion": "promo-icon",
+    "card_vp": "1"
+  },
+  {
+    "card_cost": "11",
+    "card_title": "Solar Panel Foundry",
+    "card_tags": [
+      "power",
+      "moon",
+      "building"
+    ],
+    "expansion": "moon-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "11",
+    "card_title": "Solar Power",
+    "card_tags": [
+      "power",
+      "building"
+    ],
+    "expansion": null,
+    "card_vp": "1"
+  },
+  {
+    "card_cost": "9",
+    "card_title": "Solar Probe",
+    "card_tags": [
+      "space",
+      "science",
+      "event"
+    ],
+    "expansion": "colonies-icon",
+    "card_vp": "1"
+  },
+  {
+    "card_cost": "23",
+    "card_title": "Solar Reflectors",
+    "card_tags": [
+      "space"
+    ],
+    "expansion": "colonies-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "12",
+    "card_title": "Solar Storm",
+    "card_tags": [
+      "space",
+      "event"
+    ],
+    "expansion": "pathfinders-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "11",
+    "card_title": "Solar Wind Power",
+    "card_tags": [
+      "science",
+      "space",
+      "power"
+    ],
+    "expansion": null,
+    "card_vp": null
+  },
+  {
+    "card_cost": "7",
+    "card_title": "Solarnet",
+    "card_tags": [],
+    "expansion": "venus-icon",
+    "card_vp": "1"
+  },
+  {
+    "card_cost": "12",
+    "card_title": "Solarpedia",
+    "card_tags": [
+      "space"
+    ],
+    "expansion": "pathfinders-icon",
+    "card_vp": "1/6"
+  },
+  {
+    "card_cost": "35",
+    "card_title": "Soletta",
+    "card_tags": [
+      "space"
+    ],
+    "expansion": null,
+    "card_vp": null
+  },
+  {
+    "card_cost": "7",
+    "card_title": "Space Debris Cleaning Operation",
+    "card_tags": [
+      "mars",
+      "space",
+      "event"
+    ],
+    "expansion": "pathfinders-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "27",
+    "card_title": "Space Elevator",
+    "card_tags": [
+      "space",
+      "building"
+    ],
+    "expansion": "corpera-icon",
+    "card_vp": "2"
+  },
+  {
+    "card_cost": "12",
+    "card_title": "Space Hotels",
+    "card_tags": [
+      "space",
+      "earth"
+    ],
+    "expansion": "prelude-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "3",
+    "card_title": "Space Mirrors",
+    "card_tags": [
+      "power",
+      "space"
+    ],
+    "expansion": null,
+    "card_vp": null
+  },
+  {
+    "card_cost": "22",
+    "card_title": "Space Port",
+    "card_tags": [
+      "city",
+      "building"
+    ],
+    "expansion": "colonies-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "27",
+    "card_title": "Space Port Colony",
+    "card_tags": [
+      "space"
+    ],
+    "expansion": "colonies-icon",
+    "card_vp": "1/2"
+  },
+  {
+    "card_cost": "10",
+    "card_title": "Space Privateers",
+    "card_tags": [
+      "crime",
+      "space"
+    ],
+    "expansion": "underworld-icon",
+    "card_vp": "-2"
+  },
+  {
+    "card_cost": "13",
+    "card_title": "Space Relay",
+    "card_tags": [
+      "space",
+      "jovian"
+    ],
+    "expansion": "pathfinders-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "10",
+    "card_title": "Space Station",
+    "card_tags": [
+      "space"
+    ],
+    "expansion": "corpera-icon",
+    "card_vp": "1"
+  },
+  {
+    "card_cost": "25",
+    "card_title": "Space Wargames",
+    "card_tags": [
+      "jovian",
+      "space"
+    ],
+    "expansion": "underworld-icon",
+    "card_vp": "1/"
+  },
+  {
+    "card_cost": "4",
+    "card_title": "Special Design",
+    "card_tags": [
+      "science",
+      "event"
+    ],
+    "expansion": null,
+    "card_vp": null
+  },
+  {
+    "card_cost": "5",
+    "card_title": "Special Permit",
+    "card_tags": [
+      "plant",
+      "event"
+    ],
+    "expansion": "prelude2-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "20",
+    "card_title": "Specialized Settlement",
+    "card_tags": [
+      "city",
+      "building",
+      "mars"
+    ],
+    "expansion": "pathfinders-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "14",
+    "card_title": "Sphere Habitats",
+    "card_tags": [
+      "city",
+      "moon"
+    ],
+    "expansion": "moon-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "16",
+    "card_title": "Spin-Inducing Asteroid",
+    "card_tags": [
+      "space",
+      "event"
+    ],
+    "expansion": "venus-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "10",
+    "card_title": "Spin-off Department",
+    "card_tags": [
+      "building"
+    ],
+    "expansion": "colonies-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "9",
+    "card_title": "Sponsored Academies",
+    "card_tags": [
+      "earth",
+      "science"
+    ],
+    "expansion": "venus-icon",
+    "card_vp": "1"
+  },
+  {
+    "card_cost": "5",
+    "card_title": "Sponsored Mohole",
+    "card_tags": [
+      "building"
+    ],
+    "expansion": "turmoil-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "21",
+    "card_title": "Sponsoring Nation",
+    "card_tags": [
+      "earth"
+    ],
+    "expansion": "prelude2-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "6",
+    "card_title": "Sponsors",
+    "card_tags": [
+      "earth"
+    ],
+    "expansion": "corpera-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "7",
+    "card_title": "St. Joseph of Cupertino Mission",
+    "card_tags": [],
+    "expansion": "promo-icon",
+    "card_vp": "1/"
+  },
+  {
+    "card_cost": "6",
+    "card_title": "Staged Protests",
+    "card_tags": [
+      "crime",
+      "event"
+    ],
+    "expansion": "underworld-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "24",
+    "card_title": "Staging Station \"Behemoth\"",
+    "card_tags": [
+      "space"
+    ],
+    "expansion": "moon-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "6",
+    "card_title": "Standard Technology",
+    "card_tags": [
+      "science"
+    ],
+    "expansion": "corpera-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "6",
+    "card_title": "Standard Technology",
+    "card_tags": [
+      "science"
+    ],
+    "expansion": "underworld-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "12",
+    "card_title": "Stanford Torus",
+    "card_tags": [
+      "space",
+      "city"
+    ],
+    "expansion": "promo-icon",
+    "card_vp": "2"
+  },
+  {
+    "card_cost": "32",
+    "card_title": "Star Vegas",
+    "card_tags": [
+      "crime",
+      "space",
+      "city"
+    ],
+    "expansion": "underworld-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "5",
+    "card_title": "Static Harvesting",
+    "card_tags": [
+      "power"
+    ],
+    "expansion": "promo-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "15",
+    "card_title": "Steel Market Monopolists",
+    "card_tags": [],
+    "expansion": "moon-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "15",
+    "card_title": "Steelworks",
+    "card_tags": [
+      "building"
+    ],
+    "expansion": null,
+    "card_vp": null
+  },
+  {
+    "card_cost": "10",
+    "card_title": "Stem Field Subsidies",
+    "card_tags": [
+      "science"
+    ],
+    "expansion": "underworld-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "14",
+    "card_title": "Sting Operation",
+    "card_tags": [
+      "earth",
+      "event"
+    ],
+    "expansion": "underworld-icon",
+    "card_vp": "-2"
+  },
+  {
+    "card_cost": "22",
+    "card_title": "Stratopolis",
+    "card_tags": [
+      "city",
+      "venus"
+    ],
+    "expansion": "venus-icon",
+    "card_vp": "1/3"
+  },
+  {
+    "card_cost": "12",
+    "card_title": "Stratospheric Birds",
+    "card_tags": [
+      "venus",
+      "animal"
+    ],
+    "expansion": "venus-icon",
+    "card_vp": "1/"
+  },
+  {
+    "card_cost": "12",
+    "card_title": "Stratospheric Expedition",
+    "card_tags": [
+      "venus",
+      "space",
+      "event"
+    ],
+    "expansion": "prelude2-icon",
+    "card_vp": "1"
+  },
+  {
+    "card_cost": "25",
+    "card_title": "Strip Mine",
+    "card_tags": [
+      "building"
+    ],
+    "expansion": null,
+    "card_vp": null
+  },
+  {
+    "card_cost": "20",
+    "card_title": "Sub-Crust Measurements",
+    "card_tags": [
+      "science",
+      "building",
+      "earth"
+    ],
+    "expansion": "promo-icon",
+    "card_vp": "2"
+  },
+  {
+    "card_cost": "5",
+    "card_title": "Sub-zero Salt Fish",
+    "card_tags": [
+      "animal"
+    ],
+    "expansion": "colonies-icon",
+    "card_vp": "1/2"
+  },
+  {
+    "card_cost": "1",
+    "card_title": "Subnautic Pirates",
+    "card_tags": [
+      "crime",
+      "event"
+    ],
+    "expansion": "underworld-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "12",
+    "card_title": "Subterranean Habitats",
+    "card_tags": [
+      "moon"
+    ],
+    "expansion": "moon-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "11",
+    "card_title": "Subterranean Reservoir",
+    "card_tags": [
+      "event"
+    ],
+    "expansion": null,
+    "card_vp": null
+  },
+  {
+    "card_cost": "10",
+    "card_title": "Subterranean Sea",
+    "card_tags": [
+      "building"
+    ],
+    "expansion": "underworld-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "21",
+    "card_title": "Sulphur Exports",
+    "card_tags": [
+      "venus",
+      "space"
+    ],
+    "expansion": "venus-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "6",
+    "card_title": "Sulphur-Eating Bacteria",
+    "card_tags": [
+      "venus",
+      "microbe"
+    ],
+    "expansion": "venus-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "10",
+    "card_title": "Summit Logistics",
+    "card_tags": [
+      "building",
+      "space"
+    ],
+    "expansion": "prelude2-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "4",
+    "card_title": "Supercapacitors",
+    "card_tags": [
+      "power",
+      "building"
+    ],
+    "expansion": "promo-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "9",
+    "card_title": "Supermarkets",
+    "card_tags": [],
+    "expansion": "promo-icon",
+    "card_vp": "1"
+  },
+  {
+    "card_cost": "3",
+    "card_title": "Supported Research",
+    "card_tags": [
+      "science"
+    ],
+    "expansion": "turmoil-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "4",
+    "card_title": "Symbiotic Fungus",
+    "card_tags": [
+      "microbe"
+    ],
+    "expansion": null,
+    "card_vp": null
+  },
+  {
+    "card_cost": "8",
+    "card_title": "Syndicate Pirate Raids",
+    "card_tags": [
+      "space",
+      "event"
+    ],
+    "expansion": "moon-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "2",
+    "card_title": "Takonda Castle (VII)",
+    "card_tags": [
+      "power",
+      "plant"
+    ],
+    "expansion": "starwars-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "4",
+    "card_title": "Tardigrades",
+    "card_tags": [
+      "microbe"
+    ],
+    "expansion": "corpera-icon",
+    "card_vp": "1/4"
+  },
+  {
+    "card_cost": "5",
+    "card_title": "Technology Demonstration",
+    "card_tags": [
+      "science",
+      "space",
+      "event"
+    ],
+    "expansion": "corpera-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "18",
+    "card_title": "Tectonic Stress Power",
+    "card_tags": [
+      "power",
+      "building"
+    ],
+    "expansion": null,
+    "card_vp": "1"
+  },
+  {
+    "card_cost": "8",
+    "card_title": "Terraforming Contract",
+    "card_tags": [
+      "earth"
+    ],
+    "expansion": "venus-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "18",
+    "card_title": "Terraforming Control Station",
+    "card_tags": [
+      "venus",
+      "mars",
+      "space"
+    ],
+    "expansion": "pathfinders-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "33",
+    "card_title": "Terraforming Ganymede",
+    "card_tags": [
+      "jovian",
+      "space"
+    ],
+    "expansion": "corpera-icon",
+    "card_vp": "2"
+  },
+  {
+    "card_cost": "10",
+    "card_title": "Terraforming Robots",
+    "card_tags": [
+      "science"
+    ],
+    "expansion": "pathfinders-icon",
+    "card_vp": "1/"
+  },
+  {
+    "card_cost": "14",
+    "card_title": "Teslaract",
+    "card_tags": [
+      "power",
+      "building"
+    ],
+    "expansion": "promo-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "16",
+    "card_title": "The Womb",
+    "card_tags": [
+      "city",
+      "moon"
+    ],
+    "expansion": "moon-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "9",
+    "card_title": "Thermophiles",
+    "card_tags": [
+      "venus",
+      "microbe"
+    ],
+    "expansion": "venus-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "12",
+    "card_title": "Think Tank",
+    "card_tags": [
+      "mars",
+      "venus",
+      "science"
+    ],
+    "expansion": "pathfinders-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "13",
+    "card_title": "Thiolava Vents",
+    "card_tags": [
+      "microbe"
+    ],
+    "expansion": "underworld-icon",
+    "card_vp": "1/3"
+  },
+  {
+    "card_cost": "39",
+    "card_title": "Thorium Rush",
+    "card_tags": [
+      "moon",
+      "building",
+      "event"
+    ],
+    "expansion": "moon-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "21",
+    "card_title": "Titan Air-scrapping",
+    "card_tags": [
+      "jovian"
+    ],
+    "expansion": "colonies-icon",
+    "card_vp": "2"
+  },
+  {
+    "card_cost": "18",
+    "card_title": "Titan Floating Launch-pad",
+    "card_tags": [
+      "jovian"
+    ],
+    "expansion": "colonies-icon",
+    "card_vp": "1"
+  },
+  {
+    "card_cost": "18",
+    "card_title": "Titan Manufacturing Colony",
+    "card_tags": [
+      "jovian",
+      "space",
+      "building"
+    ],
+    "expansion": "underworld-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "23",
+    "card_title": "Titan Shuttles",
+    "card_tags": [
+      "jovian",
+      "space"
+    ],
+    "expansion": "colonies-icon",
+    "card_vp": "1"
+  },
+  {
+    "card_cost": "14",
+    "card_title": "Titanium Extraction Center",
+    "card_tags": [
+      "building"
+    ],
+    "expansion": "moon-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "21",
+    "card_title": "Titanium Market Monopolists",
+    "card_tags": [],
+    "expansion": "moon-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "7",
+    "card_title": "Titanium Mine",
+    "card_tags": [
+      "building"
+    ],
+    "expansion": "corpera-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "12",
+    "card_title": "Toll Station",
+    "card_tags": [
+      "space"
+    ],
+    "expansion": "corpera-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "5",
+    "card_title": "Tool with the First Order (VIII)",
+    "card_tags": [
+      "space"
+    ],
+    "expansion": "starwars-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "8",
+    "card_title": "Topsoil Contract",
+    "card_tags": [
+      "microbe",
+      "earth"
+    ],
+    "expansion": "promo-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "5",
+    "card_title": "Tosche Station (IV)",
+    "card_tags": [
+      "power",
+      "plant"
+    ],
+    "expansion": "starwars-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "23",
+    "card_title": "Towing A Comet",
+    "card_tags": [
+      "space",
+      "event"
+    ],
+    "expansion": null,
+    "card_vp": null
+  },
+  {
+    "card_cost": "4",
+    "card_title": "Trade Embargo (I)",
+    "card_tags": [
+      "space",
+      "event"
+    ],
+    "expansion": "starwars-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "6",
+    "card_title": "Trade Envoys",
+    "card_tags": [],
+    "expansion": "colonies-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "18",
+    "card_title": "Trading Colony",
+    "card_tags": [
+      "space"
+    ],
+    "expansion": "colonies-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "6",
+    "card_title": "Trans-Neptune Probe",
+    "card_tags": [
+      "science",
+      "space"
+    ],
+    "expansion": "corpera-icon",
+    "card_vp": "1"
+  },
+  {
+    "card_cost": "13",
+    "card_title": "Trees",
+    "card_tags": [
+      "plant"
+    ],
+    "expansion": null,
+    "card_vp": "1"
+  },
+  {
+    "card_cost": "13",
+    "card_title": "Tropical Resort",
+    "card_tags": [
+      "building"
+    ],
+    "expansion": "corpera-icon",
+    "card_vp": "2"
+  },
+  {
+    "card_cost": "16",
+    "card_title": "Tundra Farming",
+    "card_tags": [
+      "plant"
+    ],
+    "expansion": null,
+    "card_vp": "2"
+  },
+  {
+    "card_cost": "10",
+    "card_title": "Tunnel Boring Machine",
+    "card_tags": [
+      "building"
+    ],
+    "expansion": "underworld-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "8",
+    "card_title": "Tunneling Loophole",
+    "card_tags": [
+      "event"
+    ],
+    "expansion": "underworld-icon",
+    "card_vp": "-1"
+  },
+  {
+    "card_cost": "9",
+    "card_title": "Tunneling Subcontractor",
+    "card_tags": [
+      "crime"
+    ],
+    "expansion": "underworld-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "15",
+    "card_title": "Tycho Road Network",
+    "card_tags": [
+      "moon"
+    ],
+    "expansion": "moon-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "5",
+    "card_title": "Underground Amusement Park",
+    "card_tags": [
+      "building"
+    ],
+    "expansion": "underworld-icon",
+    "card_vp": "1"
+  },
+  {
+    "card_cost": "18",
+    "card_title": "Underground City",
+    "card_tags": [
+      "city",
+      "building"
+    ],
+    "expansion": null,
+    "card_vp": null
+  },
+  {
+    "card_cost": "6",
+    "card_title": "Underground Detonations",
+    "card_tags": [
+      "building"
+    ],
+    "expansion": null,
+    "card_vp": null
+  },
+  {
+    "card_cost": "9",
+    "card_title": "Underground Detonators",
+    "card_tags": [
+      "event"
+    ],
+    "expansion": "moon-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "12",
+    "card_title": "Underground Habitat",
+    "card_tags": [
+      "building",
+      "plant",
+      "animal"
+    ],
+    "expansion": "underworld-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "18",
+    "card_title": "Underground Railway",
+    "card_tags": [
+      "building"
+    ],
+    "expansion": "underworld-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "12",
+    "card_title": "Underground Research Center",
+    "card_tags": [
+      "wild",
+      "building"
+    ],
+    "expansion": "underworld-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "14",
+    "card_title": "Underground Shelters",
+    "card_tags": [
+      "building"
+    ],
+    "expansion": "underworld-icon",
+    "card_vp": "1/"
+  },
+  {
+    "card_cost": "7",
+    "card_title": "Underground Smuggling Ring",
+    "card_tags": [
+      "crime"
+    ],
+    "expansion": "underworld-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "2",
+    "card_title": "Undermoon Drug Lords Network",
+    "card_tags": [
+      "moon"
+    ],
+    "expansion": "moon-icon",
+    "card_vp": "-1"
+  },
+  {
+    "card_cost": "4",
+    "card_title": "Unexpected Application",
+    "card_tags": [
+      "venus",
+      "event"
+    ],
+    "expansion": "prelude2-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "6",
+    "card_title": "Urban Decomposers",
+    "card_tags": [
+      "microbe"
+    ],
+    "expansion": "colonies-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "10",
+    "card_title": "Urbanized Area",
+    "card_tags": [
+      "city",
+      "building"
+    ],
+    "expansion": null,
+    "card_vp": null
+  },
+  {
+    "card_cost": "21",
+    "card_title": "Venera Base",
+    "card_tags": [
+      "venus",
+      "venus",
+      "city"
+    ],
+    "expansion": "pathfinders-icon",
+    "card_vp": "1/2"
+  },
+  {
+    "card_cost": "30",
+    "card_title": "Venus Allies",
+    "card_tags": [
+      "venus",
+      "space"
+    ],
+    "expansion": "prelude2-icon",
+    "card_vp": "2"
+  },
+  {
+    "card_cost": "4",
+    "card_title": "Venus Governor",
+    "card_tags": [
+      "venus",
+      "venus"
+    ],
+    "expansion": "venus-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "7",
+    "card_title": "Venus Magnetizer",
+    "card_tags": [
+      "venus"
+    ],
+    "expansion": "venus-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "18",
+    "card_title": "Venus Orbital Survey",
+    "card_tags": [
+      "venus",
+      "space"
+    ],
+    "expansion": "prelude2-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "9",
+    "card_title": "Venus Shuttles",
+    "card_tags": [
+      "venus"
+    ],
+    "expansion": "prelude2-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "20",
+    "card_title": "Venus Soils",
+    "card_tags": [
+      "venus",
+      "plant"
+    ],
+    "expansion": "venus-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "12",
+    "card_title": "Venus Trade Hub",
+    "card_tags": [
+      "venus",
+      "space"
+    ],
+    "expansion": "prelude2-icon",
+    "card_vp": "1"
+  },
+  {
+    "card_cost": "9",
+    "card_title": "Venus Waystation",
+    "card_tags": [
+      "venus",
+      "space"
+    ],
+    "expansion": "venus-icon",
+    "card_vp": "1"
+  },
+  {
+    "card_cost": "15",
+    "card_title": "Venusian Animals",
+    "card_tags": [
+      "venus",
+      "animal",
+      "science"
+    ],
+    "expansion": "venus-icon",
+    "card_vp": "1/"
+  },
+  {
+    "card_cost": "5",
+    "card_title": "Venusian Insects",
+    "card_tags": [
+      "venus",
+      "microbe"
+    ],
+    "expansion": "venus-icon",
+    "card_vp": "1/2"
+  },
+  {
+    "card_cost": "13",
+    "card_title": "Venusian Plants",
+    "card_tags": [
+      "venus",
+      "plant"
+    ],
+    "expansion": "venus-icon",
+    "card_vp": "1"
+  },
+  {
+    "card_cost": "8",
+    "card_title": "Vermin",
+    "card_tags": [
+      "microbe",
+      "animal"
+    ],
+    "expansion": "promo-icon",
+    "card_vp": "10: -1/*"
+  },
+  {
+    "card_cost": "15",
+    "card_title": "Vesta Shipyard",
+    "card_tags": [
+      "jovian",
+      "space"
+    ],
+    "expansion": "corpera-icon",
+    "card_vp": "1"
+  },
+  {
+    "card_cost": "9",
+    "card_title": "Viral Enhancers",
+    "card_tags": [
+      "science",
+      "microbe"
+    ],
+    "expansion": "corpera-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "1",
+    "card_title": "Virus",
+    "card_tags": [
+      "microbe",
+      "event"
+    ],
+    "expansion": "corpera-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "8",
+    "card_title": "Voltaic Metallurgy",
+    "card_tags": [
+      "science",
+      "power"
+    ],
+    "expansion": "underworld-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "12",
+    "card_title": "Volunteer Mining Initiative",
+    "card_tags": [
+      "event"
+    ],
+    "expansion": "underworld-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "5",
+    "card_title": "Vote Of No Confidence",
+    "card_tags": [
+      "event"
+    ],
+    "expansion": "turmoil-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "14",
+    "card_title": "Warp Drive",
+    "card_tags": [
+      "science"
+    ],
+    "expansion": "colonies-icon",
+    "card_vp": "2"
+  },
+  {
+    "card_cost": "25",
+    "card_title": "Water Import From Europa",
+    "card_tags": [
+      "jovian",
+      "space"
+    ],
+    "expansion": null,
+    "card_vp": "1/"
+  },
+  {
+    "card_cost": "12",
+    "card_title": "Water Splitting Plant",
+    "card_tags": [
+      "building"
+    ],
+    "expansion": null,
+    "card_vp": null
+  },
+  {
+    "card_cost": "9",
+    "card_title": "Water to Venus",
+    "card_tags": [
+      "space",
+      "event"
+    ],
+    "expansion": "venus-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "12",
+    "card_title": "Water Treatment Complex",
+    "card_tags": [
+      "moon"
+    ],
+    "expansion": "moon-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "8",
+    "card_title": "Wave Power",
+    "card_tags": [
+      "power"
+    ],
+    "expansion": null,
+    "card_vp": "1"
+  },
+  {
+    "card_cost": "8",
+    "card_title": "We Grow As One",
+    "card_tags": [
+      "space",
+      "event"
+    ],
+    "expansion": "moon-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "20",
+    "card_title": "Wetlands",
+    "card_tags": [
+      "plant",
+      "mars"
+    ],
+    "expansion": "pathfinders-icon",
+    "card_vp": "1"
+  },
+  {
+    "card_cost": "9",
+    "card_title": "WG Project",
+    "card_tags": [
+      "earth"
+    ],
+    "expansion": "prelude2-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "10",
+    "card_title": "Whales",
+    "card_tags": [
+      "animal"
+    ],
+    "expansion": "underworld-icon",
+    "card_vp": "1/"
+  },
+  {
+    "card_cost": "15",
+    "card_title": "Wildlife Dome",
+    "card_tags": [
+      "animal",
+      "plant",
+      "building"
+    ],
+    "expansion": "turmoil-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "6",
+    "card_title": "Windmills",
+    "card_tags": [
+      "power",
+      "building"
+    ],
+    "expansion": null,
+    "card_vp": "1"
+  },
+  {
+    "card_cost": "8",
+    "card_title": "Worms",
+    "card_tags": [
+      "microbe"
+    ],
+    "expansion": null,
+    "card_vp": null
+  },
+  {
+    "card_cost": "13",
+    "card_title": "Zeppelins",
+    "card_tags": [],
+    "expansion": null,
+    "card_vp": "1"
+  },
+  {
+    "card_cost": "",
+    "card_title": "corporation",
+    "card_tags": [
+      "space"
+    ],
+    "expansion": "pathfinders-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "",
+    "card_title": "corporationAERON GENOMICS",
+    "card_tags": [
+      "animal"
+    ],
+    "expansion": "underworld-icon",
+    "card_vp": "1/3"
+  },
+  {
+    "card_cost": "",
+    "card_title": "corporationAgricola Inc",
+    "card_tags": [
+      "plant"
+    ],
+    "expansion": "community-icon",
+    "card_vp": "?"
+  },
+  {
+    "card_cost": "",
+    "card_title": "corporation",
+    "card_tags": [
+      "venus"
+    ],
+    "expansion": "pathfinders-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "",
+    "card_title": "corporationANUBISSECURITIES",
+    "card_tags": [
+      "earth"
+    ],
+    "expansion": "underworld-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "",
+    "card_title": "corporationAPHRODITE",
+    "card_tags": [
+      "plant",
+      "venus"
+    ],
+    "expansion": "venus-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "",
+    "card_title": "corporationARBORISTCOLLECTIVE",
+    "card_tags": [
+      "plant"
+    ],
+    "expansion": "underworld-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "",
+    "card_title": "corporationArcadianCommunities",
+    "card_tags": [],
+    "expansion": "promo-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "",
+    "card_title": "corporationARIDOR",
+    "card_tags": [],
+    "expansion": "colonies-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "",
+    "card_title": "corporationARKLIGHT",
+    "card_tags": [
+      "animal"
+    ],
+    "expansion": "colonies-icon",
+    "card_vp": "1/2"
+  },
+  {
+    "card_cost": "",
+    "card_title": "corporationAstrodrill",
+    "card_tags": [
+      "space"
+    ],
+    "expansion": "promo-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "",
+    "card_title": "corporationAthena",
+    "card_tags": [
+      "earth"
+    ],
+    "expansion": "community-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "",
+    "card_title": "corporation",
+    "card_tags": [
+      "mars"
+    ],
+    "expansion": "pathfinders-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "",
+    "card_title": "corporationBEGINNER CORPORATION",
+    "card_tags": [],
+    "expansion": null,
+    "card_vp": null
+  },
+  {
+    "card_cost": "",
+    "card_title": "corporation",
+    "card_tags": [
+      "microbe"
+    ],
+    "expansion": "pathfinders-icon",
+    "card_vp": "1/3"
+  },
+  {
+    "card_cost": "",
+    "card_title": "corporationCELESTIC",
+    "card_tags": [
+      "venus"
+    ],
+    "expansion": "venus-icon",
+    "card_vp": "1/3"
+  },
+  {
+    "card_cost": "",
+    "card_title": "corporation㨐Cheung Shing■■MARS■■",
+    "card_tags": [
+      "building"
+    ],
+    "expansion": "prelude-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "",
+    "card_title": "corporation",
+    "card_tags": [
+      "wild",
+      "wild"
+    ],
+    "expansion": "pathfinders-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "",
+    "card_title": "corporation",
+    "card_tags": [
+      "science",
+      "earth"
+    ],
+    "expansion": "pathfinders-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "",
+    "card_title": "corporationCREDICOR",
+    "card_tags": [],
+    "expansion": null,
+    "card_vp": null
+  },
+  {
+    "card_cost": "",
+    "card_title": "corporationCRESCENT RESEARCHASSOCIATION",
+    "card_tags": [
+      "science",
+      "moon"
+    ],
+    "expansion": "moon-icon",
+    "card_vp": "1/3"
+  },
+  {
+    "card_cost": "",
+    "card_title": "corporationCuriosity II",
+    "card_tags": [
+      "science",
+      "building"
+    ],
+    "expansion": "community-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "",
+    "card_title": "corporationDEMETRONLABS",
+    "card_tags": [
+      "science"
+    ],
+    "expansion": "underworld-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "",
+    "card_title": "corporationECOLINE",
+    "card_tags": [
+      "plant"
+    ],
+    "expansion": null,
+    "card_vp": null
+  },
+  {
+    "card_cost": "",
+    "card_title": "corporation",
+    "card_tags": [
+      "microbe",
+      "plant"
+    ],
+    "expansion": "prelude2-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "",
+    "card_title": "corporationEris",
+    "card_tags": [
+      "building"
+    ],
+    "expansion": "community-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "",
+    "card_title": "corporationFACTORUM",
+    "card_tags": [
+      "power",
+      "building"
+    ],
+    "expansion": "promo-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "",
+    "card_title": "corporationGagarin Mobile Base",
+    "card_tags": [
+      "science"
+    ],
+    "expansion": "pathfinders-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "",
+    "card_title": "corporation",
+    "card_tags": [
+      "mars"
+    ],
+    "expansion": "pathfinders-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "",
+    "card_title": "corporationHADESPHEREINDUSTRIES",
+    "card_tags": [
+      "building"
+    ],
+    "expansion": "underworld-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "",
+    "card_title": "corporationHECATESPEDITIONS",
+    "card_tags": [
+      "earth",
+      "space"
+    ],
+    "expansion": "underworld-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "",
+    "card_title": "corporationHELION",
+    "card_tags": [
+      "space"
+    ],
+    "expansion": null,
+    "card_vp": null
+  },
+  {
+    "card_cost": "",
+    "card_title": "corporationHenkei Genetics",
+    "card_tags": [
+      "microbe"
+    ],
+    "expansion": "underworld-icon",
+    "card_vp": "1/3"
+  },
+  {
+    "card_cost": "",
+    "card_title": "corporationIncite",
+    "card_tags": [
+      "science"
+    ],
+    "expansion": "community-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "",
+    "card_title": "corporationINTERPLANETARYCINEMATICS",
+    "card_tags": [
+      "building"
+    ],
+    "expansion": null,
+    "card_vp": null
+  },
+  {
+    "card_cost": "",
+    "card_title": "corporation",
+    "card_tags": [
+      "animal",
+      "moon"
+    ],
+    "expansion": "moon-icon",
+    "card_vp": "1/2"
+  },
+  {
+    "card_cost": "",
+    "card_title": "corporationXINVENTRIX",
+    "card_tags": [
+      "science"
+    ],
+    "expansion": null,
+    "card_vp": null
+  },
+  {
+    "card_cost": "",
+    "card_title": "corporationJENSON-BOYLE & CO",
+    "card_tags": [
+      "crime"
+    ],
+    "expansion": "underworld-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "",
+    "card_title": "corporationJUNK VENTURES",
+    "card_tags": [],
+    "expansion": "community-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "",
+    "card_title": "corporationKEPLERTEC",
+    "card_tags": [
+      "jovian",
+      "space"
+    ],
+    "expansion": "underworld-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "",
+    "card_title": "corporationKingdom ofTauraro",
+    "card_tags": [
+      "city"
+    ],
+    "expansion": "underworld-icon",
+    "card_vp": "-2"
+  },
+  {
+    "card_cost": "",
+    "card_title": "corporationKuiperCooperative",
+    "card_tags": [
+      "space",
+      "space"
+    ],
+    "expansion": "promo-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "",
+    "card_title": "corporationLAKEFRONTRESORTS",
+    "card_tags": [
+      "building"
+    ],
+    "expansion": "turmoil-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "",
+    "card_title": "corporation",
+    "card_tags": [
+      "moon"
+    ],
+    "expansion": "moon-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "",
+    "card_title": "corporation",
+    "card_tags": [
+      "moon",
+      "building"
+    ],
+    "expansion": "moon-icon",
+    "card_vp": "1/"
+  },
+  {
+    "card_cost": "",
+    "card_title": "corporation",
+    "card_tags": [
+      "moon",
+      "space"
+    ],
+    "expansion": "moon-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "",
+    "card_title": "corporationMANUTECH",
+    "card_tags": [
+      "building"
+    ],
+    "expansion": "venus-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "",
+    "card_title": "corporation",
+    "card_tags": [
+      "mars"
+    ],
+    "expansion": "pathfinders-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "",
+    "card_title": "corporation",
+    "card_tags": [],
+    "expansion": "pathfinders-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "",
+    "card_title": "corporationMARSMATHS",
+    "card_tags": [
+      "science"
+    ],
+    "expansion": "pathfinders-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "",
+    "card_title": "corporation",
+    "card_tags": [
+      "mars"
+    ],
+    "expansion": "pathfinders-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "",
+    "card_title": "corporationMIDAS",
+    "card_tags": [],
+    "expansion": "community-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "",
+    "card_title": "corporation",
+    "card_tags": [],
+    "expansion": "pathfinders-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "",
+    "card_title": "corporationMININGGUILD",
+    "card_tags": [
+      "building",
+      "building"
+    ],
+    "expansion": null,
+    "card_vp": null
+  },
+  {
+    "card_cost": "",
+    "card_title": "corporation▲monsINSURANCE",
+    "card_tags": [],
+    "expansion": "promo-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "",
+    "card_title": "corporationMORNING STAR INC.",
+    "card_tags": [
+      "venus"
+    ],
+    "expansion": "venus-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "",
+    "card_title": "corporation",
+    "card_tags": [
+      "science",
+      "moon"
+    ],
+    "expansion": "moon-icon",
+    "card_vp": "1/2"
+  },
+  {
+    "card_cost": "",
+    "card_title": "corporationNIRGALENTERPRISES",
+    "card_tags": [
+      "power",
+      "plant",
+      "building"
+    ],
+    "expansion": "prelude2-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "",
+    "card_title": "corporation",
+    "card_tags": [],
+    "expansion": "pathfinders-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "",
+    "card_title": "corporation",
+    "card_tags": [
+      "space"
+    ],
+    "expansion": "prelude2-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "",
+    "card_title": "corporationPharmacyUnion",
+    "card_tags": [
+      "microbe",
+      "microbe"
+    ],
+    "expansion": "promo-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "",
+    "card_title": "corporationPHILARES",
+    "card_tags": [
+      "building"
+    ],
+    "expansion": "promo-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "",
+    "card_title": "corporationPHOBOLOG",
+    "card_tags": [
+      "space"
+    ],
+    "expansion": null,
+    "card_vp": null
+  },
+  {
+    "card_cost": "",
+    "card_title": "corporationPlaywrights",
+    "card_tags": [
+      "power"
+    ],
+    "expansion": "community-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "",
+    "card_title": "corporationPOINT LUNA",
+    "card_tags": [
+      "space",
+      "earth"
+    ],
+    "expansion": "prelude-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "",
+    "card_title": "corporation",
+    "card_tags": [
+      "space"
+    ],
+    "expansion": "pathfinders-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "",
+    "card_title": "corporationPolderTECHDutch",
+    "card_tags": [
+      "earth"
+    ],
+    "expansion": "promo-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "",
+    "card_title": "corporationPOLYPHEMOS",
+    "card_tags": [],
+    "expansion": "colonies-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "",
+    "card_title": "corporationPOSEIDON",
+    "card_tags": [],
+    "expansion": "colonies-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "",
+    "card_title": "corporationPRISTAR",
+    "card_tags": [],
+    "expansion": "turmoil-icon",
+    "card_vp": "1/"
+  },
+  {
+    "card_cost": "",
+    "card_title": "corporationPROJECTWORKSHOP",
+    "card_tags": [
+      "earth"
+    ],
+    "expansion": "community-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "",
+    "card_title": "corporationRecyclon",
+    "card_tags": [
+      "microbe",
+      "building"
+    ],
+    "expansion": "promo-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "",
+    "card_title": "corporation",
+    "card_tags": [
+      "jovian"
+    ],
+    "expansion": "pathfinders-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "",
+    "card_title": "corporation",
+    "card_tags": [
+      "mars",
+      "venus"
+    ],
+    "expansion": "pathfinders-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "",
+    "card_title": "corporationROBINSON•—•—•—•—•—•—•INDUSTRIES",
+    "card_tags": [],
+    "expansion": "prelude-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "",
+    "card_title": "corporationSagitta",
+    "card_tags": [],
+    "expansion": "prelude2-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "",
+    "card_title": "corporationSATURN●SYSTEMS",
+    "card_tags": [
+      "jovian"
+    ],
+    "expansion": "corpera-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "",
+    "card_title": "corporationSeptem Tribus",
+    "card_tags": [
+      "wild"
+    ],
+    "expansion": "turmoil-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "",
+    "card_title": "corporationSOLBank",
+    "card_tags": [],
+    "expansion": "pathfinders-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "",
+    "card_title": "corporation",
+    "card_tags": [
+      "science",
+      "plant"
+    ],
+    "expansion": "pathfinders-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "",
+    "card_title": "corporation",
+    "card_tags": [
+      "city",
+      "earth"
+    ],
+    "expansion": "prelude2-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "",
+    "card_title": "corporationSPLICETACTICAL GENOMICS",
+    "card_tags": [
+      "microbe"
+    ],
+    "expansion": "promo-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "",
+    "card_title": "corporation",
+    "card_tags": [
+      "building",
+      "city"
+    ],
+    "expansion": "pathfinders-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "",
+    "card_title": "corporationSTORMCRAFTINCORPORATED",
+    "card_tags": [
+      "jovian"
+    ],
+    "expansion": "colonies-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "",
+    "card_title": "corporation",
+    "card_tags": [
+      "moon"
+    ],
+    "expansion": "moon-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "",
+    "card_title": "corporationTERACTOR",
+    "card_tags": [
+      "earth"
+    ],
+    "expansion": "corpera-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "",
+    "card_title": "corporationTERRALABSRESEARCH",
+    "card_tags": [
+      "science",
+      "earth"
+    ],
+    "expansion": "turmoil-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "",
+    "card_title": "corporationTharsis Republic",
+    "card_tags": [
+      "building"
+    ],
+    "expansion": null,
+    "card_vp": null
+  },
+  {
+    "card_cost": "",
+    "card_title": "corporation",
+    "card_tags": [
+      "moon",
+      "moon"
+    ],
+    "expansion": "moon-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "",
+    "card_title": "corporation",
+    "card_tags": [
+      "moon"
+    ],
+    "expansion": "moon-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "",
+    "card_title": "corporation",
+    "card_tags": [
+      "city",
+      "moon"
+    ],
+    "expansion": "moon-icon",
+    "card_vp": "1/"
+  },
+  {
+    "card_cost": "",
+    "card_title": "corporationTHORGATE",
+    "card_tags": [
+      "power"
+    ],
+    "expansion": null,
+    "card_vp": null
+  },
+  {
+    "card_cost": "",
+    "card_title": "corporationTYCHOMAGNETICS",
+    "card_tags": [
+      "power",
+      "science"
+    ],
+    "expansion": "promo-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "",
+    "card_title": "corporationUNITED NATIONSMARS INITIATIVE",
+    "card_tags": [
+      "earth"
+    ],
+    "expansion": null,
+    "card_vp": null
+  },
+  {
+    "card_cost": "",
+    "card_title": "corporationUNITED NATIONSMISSION ONE",
+    "card_tags": [
+      "earth"
+    ],
+    "expansion": "community-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "",
+    "card_title": "corporationUTOPIAINVEST",
+    "card_tags": [
+      "building"
+    ],
+    "expansion": "turmoil-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "",
+    "card_title": "corporationVALLEYTRUST",
+    "card_tags": [
+      "earth"
+    ],
+    "expansion": "prelude-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "",
+    "card_title": "corporationVIRON",
+    "card_tags": [
+      "microbe"
+    ],
+    "expansion": "venus-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "",
+    "card_title": "corporationVITOR",
+    "card_tags": [
+      "earth"
+    ],
+    "expansion": "prelude-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "",
+    "card_title": "corporationVOLTAGON",
+    "card_tags": [
+      "power"
+    ],
+    "expansion": "underworld-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "",
+    "card_title": "preludeAcquired Space Agency",
+    "card_tags": [],
+    "expansion": "prelude-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "",
+    "card_title": "preludeAerospace Mission",
+    "card_tags": [
+      "space"
+    ],
+    "expansion": "community-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "",
+    "card_title": "preludeAllied Bank",
+    "card_tags": [
+      "earth"
+    ],
+    "expansion": "prelude-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "",
+    "card_title": "preludeAnti-desertification Techniques",
+    "card_tags": [
+      "microbe",
+      "plant"
+    ],
+    "expansion": "promo-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "",
+    "card_title": "preludeApplied Science",
+    "card_tags": [
+      "wild"
+    ],
+    "expansion": "prelude2-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "",
+    "card_title": "preludeAquifer Turbines",
+    "card_tags": [
+      "power"
+    ],
+    "expansion": "prelude-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "",
+    "card_title": "preludeAtmospheric Enhancers",
+    "card_tags": [
+      "venus"
+    ],
+    "expansion": "prelude2-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "",
+    "card_title": "preludeBasic Infrastructure",
+    "card_tags": [
+      "moon"
+    ],
+    "expansion": "moon-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "",
+    "card_title": "preludeBattery Shipment",
+    "card_tags": [
+      "power"
+    ],
+    "expansion": "underworld-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "",
+    "card_title": "preludeBiofuels",
+    "card_tags": [
+      "microbe"
+    ],
+    "expansion": "prelude-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "",
+    "card_title": "preludeBiolab",
+    "card_tags": [
+      "science"
+    ],
+    "expansion": "prelude-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "",
+    "card_title": "preludeBiosphere Support",
+    "card_tags": [
+      "plant"
+    ],
+    "expansion": "prelude-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "",
+    "card_title": "preludeBoard of Directors",
+    "card_tags": [
+      "earth"
+    ],
+    "expansion": "prelude2-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "",
+    "card_title": "preludeBusiness Empire",
+    "card_tags": [
+      "earth"
+    ],
+    "expansion": "prelude-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "",
+    "card_title": "preludeBy-Election",
+    "card_tags": [
+      "wild"
+    ],
+    "expansion": "community-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "",
+    "card_title": "preludeCentral Reservoir",
+    "card_tags": [
+      "building"
+    ],
+    "expansion": "underworld-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "",
+    "card_title": "preludeCloud Vortex Outpost",
+    "card_tags": [
+      "venus"
+    ],
+    "expansion": "underworld-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "",
+    "card_title": "preludeCo-leadership",
+    "card_tags": [],
+    "expansion": "ceo-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "",
+    "card_title": "preludeCO² Reducers",
+    "card_tags": [
+      "microbe",
+      "venus"
+    ],
+    "expansion": "pathfinders-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "",
+    "card_title": "preludeColony Trade Hub",
+    "card_tags": [
+      "space"
+    ],
+    "expansion": "prelude2-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "",
+    "card_title": "preludeCore Mine",
+    "card_tags": [
+      "moon"
+    ],
+    "expansion": "moon-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "",
+    "card_title": "preludeCorporate Archives",
+    "card_tags": [
+      "science"
+    ],
+    "expansion": "promo-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "",
+    "card_title": "preludeCorridors of Power",
+    "card_tags": [
+      "earth"
+    ],
+    "expansion": "prelude2-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "",
+    "card_title": "preludeCrew Training",
+    "card_tags": [
+      "clone",
+      "clone"
+    ],
+    "expansion": "pathfinders-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "",
+    "card_title": "preludeDeep Space Operations",
+    "card_tags": [
+      "space"
+    ],
+    "expansion": "pathfinders-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "",
+    "card_title": "preludeDeepwater Dome",
+    "card_tags": [
+      "plant",
+      "building"
+    ],
+    "expansion": "underworld-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "",
+    "card_title": "preludeDesign Company",
+    "card_tags": [
+      "mars"
+    ],
+    "expansion": "pathfinders-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "",
+    "card_title": "preludeDome Farming",
+    "card_tags": [
+      "plant",
+      "building"
+    ],
+    "expansion": "prelude-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "",
+    "card_title": "preludeDonation",
+    "card_tags": [],
+    "expansion": "prelude-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "",
+    "card_title": "preludeDouble Down",
+    "card_tags": [],
+    "expansion": "promo-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "",
+    "card_title": "preludeEarly Colonization",
+    "card_tags": [
+      "space"
+    ],
+    "expansion": "prelude2-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "",
+    "card_title": "preludeEarly Settlement",
+    "card_tags": [
+      "building",
+      "city"
+    ],
+    "expansion": "prelude-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "",
+    "card_title": "preludeEccentric Sponsor",
+    "card_tags": [],
+    "expansion": "prelude-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "",
+    "card_title": "preludeEcology Experts",
+    "card_tags": [
+      "plant",
+      "microbe"
+    ],
+    "expansion": "prelude-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "",
+    "card_title": "preludeElection Sponsorship",
+    "card_tags": [
+      "crime"
+    ],
+    "expansion": "underworld-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "",
+    "card_title": "preludeExecutive Order",
+    "card_tags": [],
+    "expansion": "community-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "",
+    "card_title": "preludeExperienced Martians",
+    "card_tags": [],
+    "expansion": "pathfinders-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "",
+    "card_title": "preludeExperimental Forest",
+    "card_tags": [
+      "plant"
+    ],
+    "expansion": "prelude-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "",
+    "card_title": "preludeFirst Lunar Settlement",
+    "card_tags": [
+      "city",
+      "moon"
+    ],
+    "expansion": "moon-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "",
+    "card_title": "preludeFloating Trade Hub",
+    "card_tags": [
+      "space"
+    ],
+    "expansion": "prelude2-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "",
+    "card_title": "preludeFocused Organization",
+    "card_tags": [],
+    "expansion": "prelude2-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "",
+    "card_title": "preludeFree Trade Port",
+    "card_tags": [
+      "earth",
+      "space"
+    ],
+    "expansion": "underworld-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "",
+    "card_title": "preludeGalilean Mining",
+    "card_tags": [
+      "jovian"
+    ],
+    "expansion": "prelude-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "",
+    "card_title": "preludeGanymede Trading Company",
+    "card_tags": [
+      "jovian",
+      "space"
+    ],
+    "expansion": "underworld-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "",
+    "card_title": "preludeGeological Expertise",
+    "card_tags": [],
+    "expansion": "underworld-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "",
+    "card_title": "preludeGiant Solar Collector",
+    "card_tags": [
+      "power",
+      "space"
+    ],
+    "expansion": "promo-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "",
+    "card_title": "preludeGreat Aquifer",
+    "card_tags": [],
+    "expansion": "prelude-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "",
+    "card_title": "preludeHigh Circles",
+    "card_tags": [
+      "earth"
+    ],
+    "expansion": "prelude2-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "",
+    "card_title": "preludeHuge Asteroid",
+    "card_tags": [],
+    "expansion": "prelude-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "",
+    "card_title": "preludeHydrogen Bombardment",
+    "card_tags": [
+      "space",
+      "venus"
+    ],
+    "expansion": "pathfinders-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "",
+    "card_title": "preludeIndustrial Complex",
+    "card_tags": [
+      "building"
+    ],
+    "expansion": "prelude2-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "",
+    "card_title": "preludeInherited Fortune",
+    "card_tags": [
+      "crime"
+    ],
+    "expansion": "underworld-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "",
+    "card_title": "preludeInvestor Plaza",
+    "card_tags": [
+      "earth",
+      "city"
+    ],
+    "expansion": "underworld-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "",
+    "card_title": "preludeIo Research Outpost",
+    "card_tags": [
+      "jovian",
+      "science"
+    ],
+    "expansion": "prelude-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "",
+    "card_title": "preludeLoan",
+    "card_tags": [],
+    "expansion": "prelude-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "",
+    "card_title": "preludeLunar Planning Office",
+    "card_tags": [
+      "moon",
+      "building"
+    ],
+    "expansion": "moon-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "",
+    "card_title": "preludeMain Belt Asteroids",
+    "card_tags": [
+      "space"
+    ],
+    "expansion": "prelude2-icon",
+    "card_vp": "1/2"
+  },
+  {
+    "card_cost": "",
+    "card_title": "preludeMartian Industries",
+    "card_tags": [
+      "building"
+    ],
+    "expansion": "prelude-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "",
+    "card_title": "preludeMerger",
+    "card_tags": [],
+    "expansion": "promo-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "",
+    "card_title": "preludeMetal-Rich Asteroid",
+    "card_tags": [],
+    "expansion": "prelude-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "",
+    "card_title": "preludeMetals Company",
+    "card_tags": [],
+    "expansion": "prelude-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "",
+    "card_title": "preludeMining Complex",
+    "card_tags": [
+      "moon"
+    ],
+    "expansion": "moon-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "",
+    "card_title": "preludeMining Operations",
+    "card_tags": [
+      "building"
+    ],
+    "expansion": "prelude-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "",
+    "card_title": "preludeMohole",
+    "card_tags": [
+      "building"
+    ],
+    "expansion": "prelude-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "",
+    "card_title": "preludeMohole Excavation",
+    "card_tags": [
+      "building"
+    ],
+    "expansion": "prelude-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "",
+    "card_title": "preludeNew Partner",
+    "card_tags": [],
+    "expansion": "promo-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "",
+    "card_title": "preludeNitrogen Shipment",
+    "card_tags": [],
+    "expansion": "prelude-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "",
+    "card_title": "preludeNobel Prize",
+    "card_tags": [
+      "wild"
+    ],
+    "expansion": "prelude2-icon",
+    "card_vp": "2"
+  },
+  {
+    "card_cost": "",
+    "card_title": "preludeOld Mining Colony",
+    "card_tags": [
+      "space"
+    ],
+    "expansion": "prelude2-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "",
+    "card_title": "preludeOrbital Construction Yard",
+    "card_tags": [
+      "space"
+    ],
+    "expansion": "prelude-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "",
+    "card_title": "preludePersonal Agenda",
+    "card_tags": [],
+    "expansion": "pathfinders-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "",
+    "card_title": "preludePlanetary Alliance",
+    "card_tags": [
+      "earth",
+      "jovian",
+      "venus"
+    ],
+    "expansion": "prelude2-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "",
+    "card_title": "preludePolar Industries",
+    "card_tags": [
+      "building"
+    ],
+    "expansion": "prelude-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "",
+    "card_title": "preludePolitical Uprising",
+    "card_tags": [],
+    "expansion": "community-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "",
+    "card_title": "preludePower Generation",
+    "card_tags": [
+      "power"
+    ],
+    "expansion": "prelude-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "",
+    "card_title": "preludePreservation Program",
+    "card_tags": [],
+    "expansion": "prelude2-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "",
+    "card_title": "preludeProject Eden",
+    "card_tags": [
+      "city",
+      "plant"
+    ],
+    "expansion": "prelude2-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "",
+    "card_title": "preludeProspecting",
+    "card_tags": [
+      "space"
+    ],
+    "expansion": "underworld-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "",
+    "card_title": "preludeRecession",
+    "card_tags": [],
+    "expansion": "prelude2-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "",
+    "card_title": "preludeResearch Grant",
+    "card_tags": [
+      "science",
+      "science"
+    ],
+    "expansion": "community-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "",
+    "card_title": "preludeResearch Grant",
+    "card_tags": [
+      "science",
+      "science"
+    ],
+    "expansion": "pathfinders-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "",
+    "card_title": "preludeResearch Network",
+    "card_tags": [
+      "wild"
+    ],
+    "expansion": "prelude-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "",
+    "card_title": "preludeRise To Power",
+    "card_tags": [],
+    "expansion": "prelude2-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "",
+    "card_title": "preludeSecret Research",
+    "card_tags": [
+      "science"
+    ],
+    "expansion": "underworld-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "",
+    "card_title": "preludeSelf-Sufficient Settlement",
+    "card_tags": [
+      "building",
+      "city"
+    ],
+    "expansion": "prelude-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "",
+    "card_title": "preludeSmelting Plant",
+    "card_tags": [
+      "building"
+    ],
+    "expansion": "prelude-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "",
+    "card_title": "preludeSociety Support",
+    "card_tags": [],
+    "expansion": "prelude-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "",
+    "card_title": "preludeSoil Bacteria",
+    "card_tags": [
+      "microbe"
+    ],
+    "expansion": "prelude2-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "",
+    "card_title": "preludeSpace Lanes",
+    "card_tags": [
+      "space"
+    ],
+    "expansion": "prelude2-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "",
+    "card_title": "preludeStrategic Base Planning",
+    "card_tags": [
+      "city",
+      "building",
+      "space"
+    ],
+    "expansion": "promo-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "",
+    "card_title": "preludeSuitable Infrastructure",
+    "card_tags": [
+      "building"
+    ],
+    "expansion": "prelude2-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "",
+    "card_title": "preludeSupplier",
+    "card_tags": [
+      "power"
+    ],
+    "expansion": "prelude-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "",
+    "card_title": "preludeSupply Drop",
+    "card_tags": [],
+    "expansion": "prelude-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "",
+    "card_title": "preludeSurvey Mission",
+    "card_tags": [
+      "mars"
+    ],
+    "expansion": "pathfinders-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "",
+    "card_title": "preludeTerraforming Deal",
+    "card_tags": [
+      "earth"
+    ],
+    "expansion": "prelude2-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "",
+    "card_title": "preludeThe New Space Race",
+    "card_tags": [
+      "science",
+      "earth"
+    ],
+    "expansion": "pathfinders-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "",
+    "card_title": "preludeTrade Advance",
+    "card_tags": [
+      "earth"
+    ],
+    "expansion": "community-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "",
+    "card_title": "preludeTunneling Operation",
+    "card_tags": [
+      "building"
+    ],
+    "expansion": "underworld-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "",
+    "card_title": "preludeUnderground Settlement",
+    "card_tags": [
+      "city",
+      "building"
+    ],
+    "expansion": "underworld-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "",
+    "card_title": "preludeUNMI Contractor",
+    "card_tags": [
+      "earth"
+    ],
+    "expansion": "prelude-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "",
+    "card_title": "preludeValuable Gases",
+    "card_tags": [
+      "jovian",
+      "venus"
+    ],
+    "expansion": "community-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "",
+    "card_title": "preludeValuable Gases",
+    "card_tags": [
+      "jovian",
+      "venus"
+    ],
+    "expansion": "pathfinders-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "",
+    "card_title": "preludeVenus Contract",
+    "card_tags": [
+      "venus"
+    ],
+    "expansion": "prelude2-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "",
+    "card_title": "preludeVenus First",
+    "card_tags": [
+      "venus"
+    ],
+    "expansion": "pathfinders-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "",
+    "card_title": "preludeVenus L1 Shade",
+    "card_tags": [
+      "space"
+    ],
+    "expansion": "prelude2-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "",
+    "card_title": "preludeVital Colony",
+    "card_tags": [
+      "mars",
+      "space"
+    ],
+    "expansion": "pathfinders-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "",
+    "card_title": "preludeWorld Government Advisor",
+    "card_tags": [
+      "earth"
+    ],
+    "expansion": "prelude2-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "",
+    "card_title": "CEOApollo",
+    "card_tags": [],
+    "expansion": "ceo-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "",
+    "card_title": "CEOAsimov",
+    "card_tags": [],
+    "expansion": "ceo-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "",
+    "card_title": "CEOBjorn",
+    "card_tags": [],
+    "expansion": "ceo-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "",
+    "card_title": "CEOCaesar",
+    "card_tags": [],
+    "expansion": "ceo-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "",
+    "card_title": "CEOClarke",
+    "card_tags": [],
+    "expansion": "ceo-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "",
+    "card_title": "CEODuncan",
+    "card_tags": [],
+    "expansion": "ceo-icon",
+    "card_vp": "?"
+  },
+  {
+    "card_cost": "",
+    "card_title": "CEOEnder",
+    "card_tags": [],
+    "expansion": "ceo-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "",
+    "card_title": "CEOFaraday",
+    "card_tags": [],
+    "expansion": "ceo-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "",
+    "card_title": "CEOFloyd",
+    "card_tags": [],
+    "expansion": "ceo-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "",
+    "card_title": "CEOGaia",
+    "card_tags": [],
+    "expansion": "ceo-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "",
+    "card_title": "CEOGordon",
+    "card_tags": [],
+    "expansion": "ceo-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "",
+    "card_title": "CEOGreta",
+    "card_tags": [],
+    "expansion": "ceo-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "",
+    "card_title": "CEOHAL 9000",
+    "card_tags": [],
+    "expansion": "ceo-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "",
+    "card_title": "CEOHuan",
+    "card_tags": [],
+    "expansion": "ceo-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "",
+    "card_title": "CEOIngrid",
+    "card_tags": [],
+    "expansion": "ceo-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "",
+    "card_title": "CEOJansson",
+    "card_tags": [],
+    "expansion": "ceo-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "",
+    "card_title": "CEOKaren",
+    "card_tags": [],
+    "expansion": "ceo-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "",
+    "card_title": "CEOLowell",
+    "card_tags": [
+      "wild"
+    ],
+    "expansion": "ceo-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "",
+    "card_title": "CEOMaria",
+    "card_tags": [],
+    "expansion": "ceo-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "",
+    "card_title": "CEOMusk",
+    "card_tags": [],
+    "expansion": "ceo-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "",
+    "card_title": "CEONaomi",
+    "card_tags": [],
+    "expansion": "ceo-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "",
+    "card_title": "CEONeil",
+    "card_tags": [],
+    "expansion": "ceo-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "",
+    "card_title": "CEOOscar",
+    "card_tags": [],
+    "expansion": "ceo-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "",
+    "card_title": "CEOPetra",
+    "card_tags": [],
+    "expansion": "ceo-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "",
+    "card_title": "CEOQuill",
+    "card_tags": [],
+    "expansion": "ceo-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "",
+    "card_title": "CEORogers",
+    "card_tags": [],
+    "expansion": "ceo-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "",
+    "card_title": "CEORyu",
+    "card_tags": [],
+    "expansion": "ceo-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "",
+    "card_title": "CEOShara",
+    "card_tags": [
+      "clone",
+      "clone"
+    ],
+    "expansion": "ceo-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "",
+    "card_title": "CEOStefan",
+    "card_tags": [],
+    "expansion": "ceo-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "",
+    "card_title": "CEOTate",
+    "card_tags": [],
+    "expansion": "ceo-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "",
+    "card_title": "CEOUlrich",
+    "card_tags": [],
+    "expansion": "ceo-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "",
+    "card_title": "CEOVan Allen",
+    "card_tags": [],
+    "expansion": "ceo-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "",
+    "card_title": "CEOWill",
+    "card_tags": [],
+    "expansion": "ceo-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "",
+    "card_title": "CEOXavier",
+    "card_tags": [],
+    "expansion": "ceo-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "",
+    "card_title": "CEOXu",
+    "card_tags": [
+      "venus"
+    ],
+    "expansion": "ceo-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "",
+    "card_title": "CEOYvonne",
+    "card_tags": [],
+    "expansion": "ceo-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": "",
+    "card_title": "CEOZan",
+    "card_tags": [],
+    "expansion": "ceo-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": null,
+    "card_title": "Air Scrapping",
+    "card_tags": [],
+    "expansion": "venus-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": null,
+    "card_title": "Air Scrapping (Var)",
+    "card_tags": [],
+    "expansion": "venus-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": null,
+    "card_title": "Aquifer",
+    "card_tags": [],
+    "expansion": null,
+    "card_vp": null
+  },
+  {
+    "card_cost": null,
+    "card_title": "Asteroid",
+    "card_tags": [],
+    "expansion": null,
+    "card_vp": null
+  },
+  {
+    "card_cost": null,
+    "card_title": "Buffer Gas",
+    "card_tags": [],
+    "expansion": null,
+    "card_vp": null
+  },
+  {
+    "card_cost": null,
+    "card_title": "City",
+    "card_tags": [],
+    "expansion": null,
+    "card_vp": null
+  },
+  {
+    "card_cost": null,
+    "card_title": "Collusion",
+    "card_tags": [],
+    "expansion": "underworld-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": null,
+    "card_title": "Colony",
+    "card_tags": [],
+    "expansion": "colonies-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": null,
+    "card_title": "Excavate",
+    "card_tags": [],
+    "expansion": "underworld-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": null,
+    "card_title": "Greenery",
+    "card_tags": [],
+    "expansion": null,
+    "card_vp": null
+  },
+  {
+    "card_cost": null,
+    "card_title": "Lunar Habitat",
+    "card_tags": [],
+    "expansion": "moon-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": null,
+    "card_title": "Lunar Habitat (var. 1)",
+    "card_tags": [],
+    "expansion": "moon-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": null,
+    "card_title": "Lunar Habitat (var. 2)",
+    "card_tags": [],
+    "expansion": "moon-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": null,
+    "card_title": "Lunar Mine",
+    "card_tags": [],
+    "expansion": "moon-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": null,
+    "card_title": "Lunar Mine (var. 1)",
+    "card_tags": [],
+    "expansion": "moon-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": null,
+    "card_title": "Lunar Mine (var. 2)",
+    "card_tags": [],
+    "expansion": "moon-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": null,
+    "card_title": "Power Plant",
+    "card_tags": [],
+    "expansion": null,
+    "card_vp": null
+  },
+  {
+    "card_cost": null,
+    "card_title": "Road Infrastructure",
+    "card_tags": [],
+    "expansion": "moon-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": null,
+    "card_title": "Road Infrastructure (var. 1)",
+    "card_tags": [],
+    "expansion": "moon-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": null,
+    "card_title": "Road Infrastructure (var. 2)",
+    "card_tags": [],
+    "expansion": "moon-icon",
+    "card_vp": null
+  },
+  {
+    "card_cost": null,
+    "card_title": "Sell Patents",
+    "card_tags": [],
+    "expansion": null,
+    "card_vp": null
+  },
+  {
+    "card_cost": null,
+    "card_title": null,
+    "card_tags": [],
+    "expansion": null,
+    "card_vp": null
+  },
+  {
+    "card_cost": null,
+    "card_title": null,
+    "card_tags": [],
+    "expansion": null,
+    "card_vp": null
+  },
+  {
+    "card_cost": null,
+    "card_title": null,
+    "card_tags": [],
+    "expansion": null,
+    "card_vp": null
+  },
+  {
+    "card_cost": null,
+    "card_title": null,
+    "card_tags": [],
+    "expansion": null,
+    "card_vp": null
+  },
+  {
+    "card_cost": null,
+    "card_title": null,
+    "card_tags": [],
+    "expansion": null,
+    "card_vp": null
+  },
+  {
+    "card_cost": null,
+    "card_title": null,
+    "card_tags": [],
+    "expansion": null,
+    "card_vp": null
+  },
+  {
+    "card_cost": null,
+    "card_title": null,
+    "card_tags": [],
+    "expansion": null,
+    "card_vp": null
+  },
+  {
+    "card_cost": null,
+    "card_title": null,
+    "card_tags": [],
+    "expansion": null,
+    "card_vp": null
+  },
+  {
+    "card_cost": null,
+    "card_title": null,
+    "card_tags": [],
+    "expansion": null,
+    "card_vp": null
+  },
+  {
+    "card_cost": null,
+    "card_title": null,
+    "card_tags": [],
+    "expansion": null,
+    "card_vp": null
+  },
+  {
+    "card_cost": null,
+    "card_title": null,
+    "card_tags": [],
+    "expansion": null,
+    "card_vp": null
+  },
+  {
+    "card_cost": null,
+    "card_title": null,
+    "card_tags": [],
+    "expansion": null,
+    "card_vp": null
+  },
+  {
+    "card_cost": null,
+    "card_title": null,
+    "card_tags": [],
+    "expansion": null,
+    "card_vp": null
+  },
+  {
+    "card_cost": null,
+    "card_title": null,
+    "card_tags": [],
+    "expansion": null,
+    "card_vp": null
+  },
+  {
+    "card_cost": null,
+    "card_title": null,
+    "card_tags": [],
+    "expansion": null,
+    "card_vp": null
+  },
+  {
+    "card_cost": null,
+    "card_title": null,
+    "card_tags": [],
+    "expansion": null,
+    "card_vp": null
+  },
+  {
+    "card_cost": null,
+    "card_title": null,
+    "card_tags": [],
+    "expansion": null,
+    "card_vp": null
+  },
+  {
+    "card_cost": null,
+    "card_title": null,
+    "card_tags": [],
+    "expansion": null,
+    "card_vp": null
+  },
+  {
+    "card_cost": null,
+    "card_title": null,
+    "card_tags": [],
+    "expansion": null,
+    "card_vp": null
+  },
+  {
+    "card_cost": null,
+    "card_title": null,
+    "card_tags": [],
+    "expansion": null,
+    "card_vp": null
+  },
+  {
+    "card_cost": null,
+    "card_title": null,
+    "card_tags": [],
+    "expansion": null,
+    "card_vp": null
+  },
+  {
+    "card_cost": null,
+    "card_title": null,
+    "card_tags": [],
+    "expansion": null,
+    "card_vp": null
+  },
+  {
+    "card_cost": null,
+    "card_title": null,
+    "card_tags": [],
+    "expansion": null,
+    "card_vp": null
+  },
+  {
+    "card_cost": null,
+    "card_title": null,
+    "card_tags": [],
+    "expansion": null,
+    "card_vp": null
+  },
+  {
+    "card_cost": null,
+    "card_title": null,
+    "card_tags": [],
+    "expansion": null,
+    "card_vp": null
+  },
+  {
+    "card_cost": null,
+    "card_title": null,
+    "card_tags": [],
+    "expansion": null,
+    "card_vp": null
+  },
+  {
+    "card_cost": null,
+    "card_title": null,
+    "card_tags": [],
+    "expansion": null,
+    "card_vp": null
+  },
+  {
+    "card_cost": null,
+    "card_title": null,
+    "card_tags": [],
+    "expansion": null,
+    "card_vp": null
+  },
+  {
+    "card_cost": null,
+    "card_title": null,
+    "card_tags": [],
+    "expansion": null,
+    "card_vp": null
+  },
+  {
+    "card_cost": null,
+    "card_title": null,
+    "card_tags": [],
+    "expansion": null,
+    "card_vp": null
+  },
+  {
+    "card_cost": null,
+    "card_title": null,
+    "card_tags": [],
+    "expansion": null,
+    "card_vp": null
+  },
+  {
+    "card_cost": null,
+    "card_title": null,
+    "card_tags": [],
+    "expansion": null,
+    "card_vp": null
+  },
+  {
+    "card_cost": null,
+    "card_title": null,
+    "card_tags": [],
+    "expansion": null,
+    "card_vp": null
+  },
+  {
+    "card_cost": null,
+    "card_title": null,
+    "card_tags": [],
+    "expansion": null,
+    "card_vp": null
+  },
+  {
+    "card_cost": null,
+    "card_title": null,
+    "card_tags": [],
+    "expansion": null,
+    "card_vp": null
+  },
+  {
+    "card_cost": null,
+    "card_title": null,
+    "card_tags": [],
+    "expansion": null,
+    "card_vp": null
+  },
+  {
+    "card_cost": null,
+    "card_title": null,
+    "card_tags": [],
+    "expansion": null,
+    "card_vp": null
+  },
+  {
+    "card_cost": null,
+    "card_title": null,
+    "card_tags": [],
+    "expansion": null,
+    "card_vp": null
+  },
+  {
+    "card_cost": null,
+    "card_title": null,
+    "card_tags": [],
+    "expansion": null,
+    "card_vp": null
+  },
+  {
+    "card_cost": null,
+    "card_title": null,
+    "card_tags": [],
+    "expansion": null,
+    "card_vp": null
+  },
+  {
+    "card_cost": null,
+    "card_title": null,
+    "card_tags": [],
+    "expansion": null,
+    "card_vp": null
+  },
+  {
+    "card_cost": null,
+    "card_title": null,
+    "card_tags": [],
+    "expansion": null,
+    "card_vp": null
+  },
+  {
+    "card_cost": null,
+    "card_title": null,
+    "card_tags": [],
+    "expansion": null,
+    "card_vp": null
+  },
+  {
+    "card_cost": null,
+    "card_title": null,
+    "card_tags": [],
+    "expansion": null,
+    "card_vp": null
+  },
+  {
+    "card_cost": null,
+    "card_title": null,
+    "card_tags": [],
+    "expansion": null,
+    "card_vp": null
+  },
+  {
+    "card_cost": null,
+    "card_title": null,
+    "card_tags": [],
+    "expansion": null,
+    "card_vp": null
+  },
+  {
+    "card_cost": null,
+    "card_title": null,
+    "card_tags": [],
+    "expansion": null,
+    "card_vp": null
+  },
+  {
+    "card_cost": null,
+    "card_title": null,
+    "card_tags": [],
+    "expansion": null,
+    "card_vp": null
+  }
+]
