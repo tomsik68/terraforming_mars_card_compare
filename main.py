@@ -1,44 +1,42 @@
 import marimo
 
-__generated_with = "0.17.8"
+__generated_with = "0.18.1"
 app = marimo.App(width="full")
 
 
 @app.cell(hide_code=True)
 def _():
-    import time
     import json
-    import requests
+    import sys
+    import warnings
+
     import marimo as mo
     import polars as pl
     import numpy as np
 
-    from shutil import which
-    from bs4 import BeautifulSoup, NavigableString, Tag
-    from playwright.async_api import async_playwright
-
     import matplotlib.pyplot as plt
+    return mo, pl, plt, sys, warnings
+
+
+@app.cell
+async def _(sys, warnings):
+    # 1. Install if in WASM/Browser
+    if "pyodide" in sys.modules:
+        import micropip
+        # deps=False fixes the error by stopping it from trying to install 
+        # Pandas/Matplotlib again (which are already in the browser)
+        await micropip.install("upsetplot", deps=False)
+
+    # 2. Import
     from upsetplot import UpSet, from_memberships, plot
 
-    import warnings
-
-    # Silence FutureWarnings specifically from the upsetplot library
+    # 3. Silence Warnings
     warnings.filterwarnings(
         "ignore", 
         category=FutureWarning, 
         module="upsetplot"
     )
-    return (
-        BeautifulSoup,
-        NavigableString,
-        Tag,
-        async_playwright,
-        from_memberships,
-        mo,
-        pl,
-        plot,
-        plt,
-    )
+    return from_memberships, plot
 
 
 @app.cell(hide_code=True)
@@ -50,121 +48,15 @@ def _(mo):
 
 
 @app.cell(hide_code=True)
-def _(mo):
-    mo.md(r"""
-    # 1) Extracting the Cards from Website
-    """)
-    return
-
-
-@app.cell(hide_code=True)
-async def _(BeautifulSoup, async_playwright):
-    # 0. Retrieving the Website content
-    async with async_playwright() as p:
-        browser = await p.chromium.launch(headless=True)
-        page = await browser.new_page()
-
-        await page.goto("https://terraforming-mars.herokuapp.com/cards")
-        # Wait for specific text to ensure cards are rendered
-        await page.wait_for_selector("text=Project Cards") 
-
-        # Get the rendered HTML
-        html = await page.content()
-        await browser.close()
-
-        # Now use Soup as usual
-        soup = BeautifulSoup(html, "html.parser")
-    return (soup,)
-
-
-@app.cell(hide_code=True)
-def _():
-    # 1. Helper functions (Keep these exactly as they are)
-    def get_text(element, selector):
-        el = element.select_one(selector)
-        return el.get_text(strip=True) if el else None
-
-    def get_specific_class(element, selector, exclude_list):
-        el = element.select_one(selector)
-        if not el:
-            return None
-        # Return the first class found that isn't in the exclude list
-        return next((c for c in el.get("class", []) if c not in exclude_list), None)
-
-    def get_tags(element, selector, exclude_class):
-        tags = element.select(selector)
-        return [
-            c for tag in tags for c in tag.get("class", []) if c != exclude_class
-        ]
-    return get_specific_class, get_tags, get_text
-
-
-@app.cell(hide_code=True)
-def _(get_specific_class, get_tags, get_text, soup):
-    # 2. The Main Extraction Loop
-    card_data_list = []
-    card_boxes = soup.select("div.cardbox")
-
-    for card in card_boxes:
-        title_selector = "div.card-title > div.card-title, div.card-title"
-
-        extracted_info = {
-            "card_cost": get_text(card, ".card-cost"),
-            "card_title": get_text(card, title_selector),
-            "card_tags": get_tags(card, ".card-tags .card-tag", "card-tag"),
-
-            # --- FIX START ---
-            # Selector changed to '.project-icon' based on your hierarchy
-            # Exclude list changed to ignore the generic 'project-icon' class
-            "expansion_icon": get_specific_class(
-                card, 
-                ".project-icon", 
-                ["project-icon"] 
-            ),
-            # --- FIX END ---
-
-            # Bonus: I added VP since it was in your hierarchy log (.card-points)
-            "card_vp": get_text(card, ".card-points")
-        }
-
-        card_data_list.append(extracted_info)
-    return (card_data_list,)
-
-
-@app.cell(hide_code=True)
-def _(NavigableString, Tag):
-    def print_simple_hierarchy(element, indent=0):
-        # Create indentation
-        space = "  " * indent
-
-        # Build the identifier string (Tag + Classes)
-        class_str = f".{'.'.join(element.get('class'))}" if element.get('class') else ""
-        print(f"{space}<{element.name}>{class_str}")
-
-        for child in element.children:
-            if isinstance(child, Tag):
-                print_simple_hierarchy(child, indent + 1)
-            elif isinstance(child, NavigableString):
-                text = str(child).strip()
-                if text:
-                    print(f"{space}  -- \"{text[:40]}...\"")
-
-    # # Run it
-    # _card = soup.select("div.cardbox")[0]
-    # print_simple_hierarchy(_card)
-    return
-
-
-@app.cell(hide_code=True)
-def _(card_data_list, pl):
+def _(mo, pl):
     # 1. Create DataFrame
     # Polars handles lists of dicts natively
-    df = pl.DataFrame(card_data_list)
+    df = pl.read_json(str(mo.notebook_location() / "cards_data.json"))
 
     # 2. Re-formatting columns
     df = (
         df.with_columns(
-            expansions=pl.col("expansion_icon")
+            expansions=pl.col("expansion")
             .fill_null("vanilla")
             .str.replace("-icon", ""),
             card_tags=pl.col("card_tags").list.eval(
@@ -177,18 +69,10 @@ def _(card_data_list, pl):
             .then(pl.concat_list(pl.lit("none")))
             .otherwise(pl.col("card_tags"))
         )
-        .drop("expansion_icon")
+        .drop("expansion")
         .drop_nulls(subset=["card_cost", "card_title"])
     )
     return (df,)
-
-
-@app.cell(hide_code=True)
-def _(mo):
-    mo.md(r"""
-    # 2) Creating UpsetPlot
-    """)
-    return
 
 
 @app.cell(hide_code=True)
@@ -220,7 +104,7 @@ def _(df, mo, pl):
     return (expansion_selector,)
 
 
-@app.cell
+@app.cell(hide_code=True)
 def _(df, expansion_selector, from_memberships, pl):
     # 3. Filtering
     df_filtered = df.filter(pl.col('expansions').is_in(expansion_selector.value))
@@ -278,6 +162,27 @@ def _(df_upset, mo, plot, plt):
         sort_categories_by="-cardinality",
     )
     mo.mpl.interactive(plt.gcf())
+    return
+
+
+@app.cell
+def _():
+    # fig_2 = plt.figure(figsize=(20, 10))
+    # upset = UpSet(
+    #     df_upset,
+    #     element_size=None,
+    #     show_counts=True,
+    #     orientation="horizontal",
+    #     min_subset_size=5,
+    #     show_percentages=True,
+    #     with_lines=False,
+    #     sort_by="cardinality",
+    #     sort_categories_by="-cardinality",
+    # )
+    # upset.add_catplot(value="card_vp", kind="strip")
+    # upset.plot()
+
+    # mo.mpl.interactive(plt.gcf())
     return
 
 
