@@ -9,6 +9,7 @@ def _():
     import sys
     import json
     import requests
+    import asyncio
     import warnings
     from io import StringIO
 
@@ -17,12 +18,11 @@ def _():
     import numpy as np
 
     import matplotlib.pyplot as plt
-    return StringIO, mo, pl, plt, requests, sys, warnings
+    return json, mo, pl, plt, requests, sys, warnings
 
 
-@app.cell
+@app.cell(hide_code=True)
 async def _(sys, warnings):
-    import asyncio
 
     github_url = "https://adamkubovic.github.io/card_compare"
 
@@ -58,18 +58,11 @@ def _(mo):
     return
 
 
-@app.cell
-def _(github_url, requests):
-    requests.get(f"{github_url}/cards_data.json")
-    return
-
-
-@app.cell
-def _(StringIO, github_url, pl, requests):
+@app.cell(hide_code=True)
+def _(github_url, json, pl, requests):
     # 1. Create DataFrame
-    # Polars handles lists of dicts natively
-
-    df = pl.read_json(StringIO(requests.get(f"{github_url}/cards_data.json")))
+    data = json.loads(requests.get(f"{github_url}/cards_data.json").text)
+    df = pl.from_dicts(data)
 
     # 2. Re-formatting columns
     df = (
